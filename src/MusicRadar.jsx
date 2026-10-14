@@ -1,6 +1,7 @@
 // Music Radar subpage
 import React from 'react'
 import { Icon } from './icons.jsx'
+import { radarDropLabel } from './radarLive.js'
 import { ClaimChip, LegalLinks, SpotifyCover, TrackInfoLayer, radarGenreTags } from './shared.jsx'
 // Layout: numbered poster-style tracklist on the left, sticky YouTube embed on the right.
 
@@ -31,9 +32,9 @@ function MusicRadar({ radar, accent, onBack, onGotoArchive, previewUrl, isPlayin
     <div className="radar" style={{ '--accent': accent }}>
       <header className="radar__header">
         <div className="radar__masthead">
-          <div className="radar__masthead-eyebrow">MUSIC RADAR · NEW EVERY 10 DAYS</div>
+          <div className="radar__masthead-eyebrow">MUSIC RADAR · NEW EVERY OTHER SUNDAY</div>
           <div className="radar__masthead-meta">
-            ISSUE {radar.number} &nbsp;·&nbsp; {radar.date} &nbsp;·&nbsp; NEXT DROP {radar.nextDate}
+            ISSUE {radar.number} &nbsp;·&nbsp; {radar.date} &nbsp;·&nbsp; NEXT DROP {radarDropLabel(radar.nextDate)}
           </div>
         </div>
       </header>

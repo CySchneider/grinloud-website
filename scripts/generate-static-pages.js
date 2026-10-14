@@ -228,7 +228,7 @@ ${head({ title, desc, url, ogType: 'music.song', image: cover || OG_IMAGE_DEFAUL
       ${spotify ? `<a class="gl-fb-cta gl-fb-cta--accent" href="${spotify}" target="_blank" rel="noreferrer">LISTEN ON SPOTIFY →</a>` : ''}
       <a class="gl-fb-cta" href="/archive/">MORE PICKS →</a>
     </div>
-    <p class="gl-fb-context">Part of GRINLOUD's daily ${seoGenre(pick.genre)} picks — new ${seoGenre(pick.genre)} tracks, hand-picked one at a time and mixed into the GRINLOUD Music Radar ${seoGenre(pick.genre)} mix every 10 days. <a href="/about.html">More about GRINLOUD</a>.</p>
+    <p class="gl-fb-context">Part of GRINLOUD's daily ${seoGenre(pick.genre)} picks — new ${seoGenre(pick.genre)} tracks, hand-picked one at a time and mixed into the GRINLOUD Music Radar ${seoGenre(pick.genre)} mix every other Sunday. <a href="/about.html">More about GRINLOUD</a>.</p>
     <div class="gl-fb-cta-row">
       ${olderPick ? `<a class="gl-fb-cta" href="/pick/${olderPick.date}/">← ${esc(olderPick.date)}</a>` : ''}
       ${newerPick ? `<a class="gl-fb-cta" href="/pick/${newerPick.date}/">${esc(newerPick.date)} →</a>` : ''}
@@ -253,7 +253,7 @@ for (const radar of publicRadars) {
   // Genres actually present in this Radar's tracklist, so the mix is
   // described by what it really contains instead of the full genre roster.
   const genrePhrase = genreMixPhrase((radar.tracks || []).map((t) => t.genre));
-  const desc = `GRINLOUD Music Radar ${radar.number}: a ${genrePhrase} mix of ${trackCount} new tracks${subtitle ? ` — ${subtitle}` : ''}, hand-picked and mixed together every 10 days.`;
+  const desc = `GRINLOUD Music Radar ${radar.number}: a ${genrePhrase} mix of ${trackCount} new tracks${subtitle ? ` — ${subtitle}` : ''}, hand-picked and mixed together every other Sunday.`;
   const image = radar.cover ? `${SITE}/${encodeURIComponent(radar.cover)}` : OG_IMAGE_DEFAULT;
 
   const jsonLd = {
@@ -300,7 +300,7 @@ ${head({ title, desc, url, ogType: 'music.playlist', image, jsonLd })}
     <h2>TRACKLIST</h2>
     <ul class="gl-fb-tracklist">${tracklistHtml}
     </ul>
-    <p class="gl-fb-context">GRINLOUD Music Radar is a ${genrePhrase} mix — ${trackCount} new tracks, hand-picked and mixed together into one set every 10 days. <a href="/about.html">More about GRINLOUD</a>.</p>
+    <p class="gl-fb-context">GRINLOUD Music Radar is a ${genrePhrase} mix — ${trackCount} new tracks, hand-picked and mixed together into one set every other Sunday. <a href="/about.html">More about GRINLOUD</a>.</p>
     <hr>
     <p style="font-size:11px; opacity:0.35;">${FOOTER_LINKS}</p>
   </div></div>
@@ -348,7 +348,7 @@ if (homePick) {
       ${spotify ? `<a class="gl-fb-cta gl-fb-cta--accent" href="${spotify}" target="_blank" rel="noreferrer">LISTEN ON SPOTIFY →</a>` : ''}
       <a class="gl-fb-cta" href="/archive/">ARCHIVE →</a>
     </div>
-    <p class="gl-fb-context">Today's ${seoGenre(homePick.genre)} Pick of the Day is part of GRINLOUD's daily ${seoGenre(homePick.genre)} picks. Every 10 days, the GRINLOUD Music Radar mixes 10 new Tech House and Bass House tracks into one set. <a href="/about.html">More about GRINLOUD</a>.</p>
+    <p class="gl-fb-context">Today's ${seoGenre(homePick.genre)} Pick of the Day is part of GRINLOUD's daily ${seoGenre(homePick.genre)} picks. Every other Sunday, the GRINLOUD Music Radar mixes 14 new Tech House and Bass House tracks into one set. <a href="/about.html">More about GRINLOUD</a>.</p>
     <hr>
     <p style="font-size:11px; opacity:0.35;">${FOOTER_LINKS}</p>
   </div>`;

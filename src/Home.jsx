@@ -4,6 +4,7 @@
 import React from 'react'
 import { PickCarousel, StreamingLinks, ShareButton, LegalLinks, SpotifyCover, TrackInfoLayer, picksVisibleThroughDate } from './shared.jsx'
 import { Icon } from './icons.jsx'
+import { radarDropLabel } from './radarLive.js'
 
 // Horizontal swipe → prev/next pick, mirroring the PREV/NEXT buttons below
 // the hero (the only pick-nav control now — no more on-screen arrows).
@@ -273,14 +274,14 @@ function Home({ pick, radar, accent, prev, next, canPrev, canNext, previewUrl, i
                 {radar.cover && <img src={radar.cover} alt={radar.title} loading="lazy" />}
               </div>
               <div className="home__radar-teaser-body">
-                <div className="home__radar-teaser-eyebrow">PART OF · MUSIC RADAR · NEW EVERY 10 DAYS</div>
+                <div className="home__radar-teaser-eyebrow">PART OF · MUSIC RADAR · NEW EVERY OTHER SUNDAY</div>
                 <div className="home__radar-teaser-title">Music Radar {radar.number}</div>
                 <div className="home__radar-teaser-meta">
                   {radar.subtitle}
                   <span className="home__radar-teaser-dot">·</span>
                   {radar.date}
                   <span className="home__radar-teaser-dot">·</span>
-                  NEXT DROP {radar.nextDate}
+                  NEXT DROP {radarDropLabel(radar.nextDate)}
                 </div>
                 <button className="home__radar-teaser-open" onClick={() => onGotoRadar(radar)}>
                   OPEN <Icon.Arrow size={11} />

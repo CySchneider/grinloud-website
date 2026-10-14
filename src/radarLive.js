@@ -44,4 +44,17 @@ function picksVisibleThroughDate(radar, previousRadars, now = new Date()) {
   return radarLastPickDate(live);
 }
 
-export { isRadarLive, radarLastPickDate, picksVisibleThroughDate };
+
+// "NEXT DROP" label. radar.nextDate is the NEXT radar's liveDate (a Monday);
+// the mix itself premieres the evening before (Sunday, RADAR_UNLOCK_HOUR), so
+// show that: "19 OCT 2026" -> "SUN 18 OCT · 18:00".
+var DAYS = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
+var MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+function radarDropLabel(nextDate) {
+  var d = new Date(nextDate + ' UTC');
+  if (isNaN(d.getTime())) return nextDate;
+  d.setUTCDate(d.getUTCDate() - 1);
+  return DAYS[d.getUTCDay()] + ' ' + String(d.getUTCDate()).padStart(2, '0') + ' ' + MONTHS[d.getUTCMonth()] + ' \u00b7 ' + RADAR_UNLOCK_HOUR + ':00';
+}
+
+export { isRadarLive, radarLastPickDate, picksVisibleThroughDate, radarDropLabel };
