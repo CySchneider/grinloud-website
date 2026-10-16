@@ -185,4 +185,62 @@ Erster bewusst etwas gemütlicherer Bass-/Tech-House-Mix der Reihe — langsamer
 
 ---
 
-*Quelle: `src/data.js` (RADAR + PREVIOUS_RADARS). Radar 011 startet ca. 31. Juli 2026 — bei Bedarf diese Datei dann um Radar 010→archiviert / 011→neu ergänzen.*
+## Radar 011 — "Tide's Back In. Turn It Up." (31 JUL 2026, intern als "August Mix" geführt)
+[Spotify](https://open.spotify.com/playlist/1otl6xFvGhkeu11vzmyZY3?si=5fb4f90dcb2243c8) · [YouTube](https://www.youtube.com/watch?v=LELsGkyGX18)
+
+Hinweis: Bei Monats-Angaben (YouTube-Titel, Tags, Meta-Description etc.) **"August 2026"** verwenden, nicht Juli — Cy führt Radar 011 redaktionell bereits als August-Ausgabe, unabhängig vom Startdatum. Video-Serie: Beach Bonfire bei Nacht (Fortsetzung/Kontrast zu Radar 010s Beach-with-Parrot, jetzt mit Lagerfeuer, Neon-/Disco-Licht-Akzenten, zwei alten Vintage-Lautsprechern als festes Prop, Acid-House-Neon-Print-Outfit statt Hibiskus-Print).
+
+Zwei Tracks aus der ursprünglichen 11er-Kandidatenliste wurden wegen Genre-/BPM-Kriterien (House/Tech House/Bass House/Progressive House, 124–132 BPM) ausgeschlossen: "Get Ruff" (Braydon Terzo, Electro/Detroit) und "150 Bands" (HUGEL u.a., Dance/Pop, 123 BPM). Reihenfolge unten ist nach BPM/Camelot-Harmonie für den Mix sortiert (nicht nach Release-Datum).
+
+| # | Titel | Artist | BPM | Key | Genre |
+|---|-------|--------|-----|-----|-------|
+| 01 | Party Time (feat. Aatig) (Extended Mix) | Tiga, Chris Lake, Aatig | 126 | Ab Major | Tech House |
+| 02 | No Brakes All Cake (Original Mix) | Shaded (LA) | 128 | Ab Major | Tech House |
+| 03 | The Melody (Original Mix) | Cloudrider | 128 | Eb Major | Bass House |
+| 04 | Can't Lose My Pace (Extended Mix) | Castle J, LOOZBONE | 130 | Eb Major | Bass House |
+| 05 | TCFS (Extended Mix) | Rafael Cerato | 129 | G Minor | Bass House |
+| 06 | TooDance (Original Mix) | Lowderz, Haluem | 130 | Ab Minor | Tech House |
+| 07 | Stop, Go (Original Mix) | Suburbia | 130 | E Major | Bass House |
+| 08 | Can I Ride (Extended Mix) | 95 South, SIDEPIECE | 132 | Gb Major | Tech House |
+| 09 | DANCE (Extended Mix) | Vion Konger | 132 | Db Major | Bass House |
+| 10 | Renegade (Original Mix) | 3Beat, Faiolli | 132 | F Major | Bass House |
+
+### Radar 011 — Pick-of-the-Day-Metadaten (31 Jul – 9 Aug 2026)
+
+Label/Release aus Beatport-Playlist-Screenshot (24 Jul 2026), Spotify-Track-Links direkt aus der Playlist ausgelesen (verifiziert). Kein Beatport-/SoundCloud-Link pro Track nötig — beide sind schon länger nicht mehr auf der Website integriert. YouTube: es gibt keinen Link pro Track, sondern nur den einen Radar-011-Playlist-Link für alle 10 Picks: https://www.youtube.com/watch?v=LELsGkyGX18
+
+1. Party Time (feat. Aatig) (Extended Mix) — Tiga, Chris Lake, Aatig
+Label: Black Book Records / Release: 10 Jul 2026 / Spotify Track: https://open.spotify.com/track/5yYY6UIqKUIgv1gFnlIokW
+
+2. No Brakes All Cake (Original Mix) — Shaded (LA)
+Label: Trick / Release: 10 Jul 2026 / Spotify Track: https://open.spotify.com/track/2YlJTRecCxvjbd1rAwmAJC
+
+3. The Melody (Original Mix) — Cloudrider
+Label: Black Lizard Records / Release: 03 Jul 2026 / Spotify Track: https://open.spotify.com/track/59WUYTYYAcKx4wvKzEHpwQ
+
+4. Can't Lose My Pace (Extended Mix) — Castle J, LOOZBONE
+Label: HUB Records / Release: 10 Jul 2026 / Spotify Track: https://open.spotify.com/track/0Wn8xXRJwWYrYlZutuJG3e
+
+5. TCFS (Extended Mix) — Rafael Cerato
+Label: Catch & Release / Release: 03 Jul 2026 / Spotify Track: https://open.spotify.com/track/4V3SzxQdZxMgxj2Db6OHoT
+
+6. TooDance (Original Mix) — Lowderz, Haluem
+Label: Nervous Records / Release: 10 Jul 2026 / Spotify Track: https://open.spotify.com/track/5QucpQw51gNKWKp97twx85
+
+7. Stop, Go (Original Mix) — Suburbia
+Label: ESSEntial. / Release: 10 Jul 2026 / Spotify Track: https://open.spotify.com/track/6tyHuj4Wl5bBjVrePGbRGe
+
+8. Can I Ride (Extended Mix) — 95 South, SIDEPIECE
+Label: LIP SERVICE / Release: 10 Jul 2026 / Spotify Track: https://open.spotify.com/track/3gXGtYT41b4FXYctdxMwCI
+
+9. DANCE (Extended Mix) — Vion Konger
+Label: Smash The House Official / Release: 03 Jul 2026 / Spotify Track: https://open.spotify.com/track/7bDqDcHAd54V7cdIsDCsfs
+
+10. Renegade (Original Mix) — 3Beat, Faiolli
+Label: Cat House Records / Release: 10 Jul 2026 / Spotify Track: https://open.spotify.com/track/70NDNlmdgU1X12CfS6C6br
+
+**Hinweis für Claude Code:** Release-Datum hier ist das Track-Release (Label-Veröffentlichung), nicht der Pick-of-the-Day-Publish-Termin — die 10 Picks laufen 31 Jul–9 Aug 2026 in obiger Reihenfolge, unabhängig vom Label-Release-Datum. Beatport/SoundCloud-Felder in `data.js` (falls noch vorhanden) für Radar 011 nicht befüllen.
+
+---
+
+*Quelle: `src/data.js` (RADAR + PREVIOUS_RADARS). Radar 011 ist live — bei Bedarf diese Datei dann um Radar 010→archiviert / 012→neu ergänzen.*

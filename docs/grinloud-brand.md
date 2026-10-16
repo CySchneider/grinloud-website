@@ -7,14 +7,16 @@
 
 **Brand:** GRINLOUD
 **Betreiber:** Isuntu GmbH (Cy / Cyrill Schneider)
-**Website:** grinloud.com (Cloudflare Pages, static HTML)
+**Website:** grinloud.com (Vite + React SPA auf Cloudflare Pages — Details: COWORK-BRIEF Abschnitt 3)
 **Instagram:** @grinloud
 **Typ:** Lifestyle Movement / Brand
 
-**Mantra (Reihenfolge wichtig):**
-> Be you. Feel good. Go for it.
+**Brand Statement:**
+> Built on bass. Done with pure passion. Because we love house music.
 
 **Tagline:** spread good vibes
+
+*(Das alte Mantra "Be you. Feel good. Go for it." ist seit Juli 2026 nicht mehr aktiv — ersetzt durch obiges Statement, das direkter auf die House-Music-Liebe einzahlt. Manifesto-Text unten entsprechend angepasst.)*
 
 **Persönlichkeit:** Laut & provokativ · Verspielt & energetisch
 **Nie:** Passiv, negativ, belehrend, sarkastisch, pastell, Stockfotos
@@ -30,8 +32,8 @@
 4. **Schriftzug-only:** SVG auf transparentem Hintergrund
 
 ### Wichtige Regeln
-- Schriftzug = **proprietärer SVG-Pfad** — nie durch Bungee oder anderen Font ersetzen
-- Dateien: `Logo_GRINLOUD_Smiley_Yellow.svg`, `Logo_GRINLOUD_Smiley_Pink.svg`, `GRINLOUD-Schriftzug.svg`
+- **Update Aug 2026 (bestätigt von Cy):** Der Website-Header zeigt die Wortmarke seither als Klartext "grinloud.com" in UnifrakturMaguntia (Google Font) statt als SVG-Pfad — löst die alte "nie durch Font ersetzen"-Regel für den Website-Header ab. Der Smiley bleibt als eigenes `<img>` daneben (`grinloud-smiley-2026.png`), ohne Border/Shadow.
+- Ältere SVG-Logotype-Dateien (`GRINLOUD-Schriftzug.svg` u.ä.) liegen evtl. noch für Social/Print/Merch bereit, werden im aktuellen Website-Code aber nirgends mehr referenziert — vor Wiederverwendung dort prüfen, ob sie noch der aktuellen Optik entsprechen.
 - Smiley-only erlaubt als Icon (Favicon, App, Sticker) — Mindestgrösse 24px
 - Kein Verzerren, Rotieren, Recolouring ausserhalb Palette
 
@@ -64,19 +66,35 @@
 
 ## Typografie
 
-### Display / Headlines
-- **Font:** Bungee (Google Fonts, Weight 400)
-- **Import:** `https://fonts.googleapis.com/css2?family=Bungee`
-- **CSS:** `font-family: 'Bungee', sans-serif;`
-- **Einsatz:** Alle Headlines, Poster, Ticker, Mantra, Buttons, Hero-Texte
-- **Nie:** Fliesstext, lange Lesestrecken
+> **Update Aug 2026:** Bungee ist NICHT mehr die Headline-Schrift der Website — das war v1.0 (statische Seite, bis Mai 2026). Seit dem React-Rebuild und dem "Quiet Signal"-Redesign (Aug 2026) gilt die Aufteilung unten. Bungee/Archivo Black leben als Stilmittel in Social/Print-Assets weiter (Instagram-Carousels, Radar-Cover-Grafiken — `RadarCover.jsx`/`Cinema.jsx`), sind aber nicht mehr im normalen Website-UI.
 
-### Body / UI
-- **Font:** DM Sans (Google Fonts)
-- **Import:** `https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500`
-- **CSS:** `font-family: 'DM Sans', sans-serif;`
-- **Gewichte:** 300 Fliesstext · 400 Highlight · 500 Labels/Tags
-- **Einsatz:** Website-Text, Captions, Bio, UI
+### Display / Headlines (Website)
+- **Font:** Space Grotesk, Weight 700 (Google Fonts)
+- **Import:** `family=Space+Grotesk:wght@400;500;600;700`
+- **CSS-Token:** `var(--qs-display)` in `src/styles.css`
+- **Einsatz:** Track-Titel, Radar-Nummer, Radar-/Archiv-Titel, Modal-Titel — grosse Headline-Elemente
+- **Nie:** Fliesstext
+
+### Body / UI (Website)
+- **Font:** DM Sans, Weight 300 (Fliesstext) / 400–500 (Highlights/Labels)
+- **Import:** `family=DM+Sans:wght@300;400;500`
+- **CSS-Token:** `var(--qs-body)` in `src/styles.css` — ist der **globale Default** (`html, body { font-family: var(--qs-body) }`)
+- **Einsatz:** Artist-Name, Meta-Zeile (BPM/Key/Label/Genre), "GRINLOUD SAYS"/"FUN FACT"-Text, Archiv-Karten, Modal-Body — praktisch aller Fliesstext
+
+### Meta / Labels / Mono (Website)
+- **Font:** JetBrains Mono, Weight 600–700
+- **CSS-Token:** `var(--qs-mono)`
+- **Einsatz:** Eyebrow-Zeilen ("PICK OF THE DAY —"), Nav-Links, Play/Streaming-Links, Legal-Footer, Radar-Nummern-Labels
+
+### Wordmark (Website-Header)
+- **Font:** UnifrakturMaguntia (Blackletter/Gothic), kein Weight-Range — ein Schnitt
+- **CSS-Token:** `var(--qs-wordmark)`
+- **Einsatz:** NUR der Klartext "grinloud.com" im Header (`TopBrand`/`TopNav`-Komponenten) — siehe Logo-Regeln oben für den Kontext
+
+### Social / Print
+- **Update Aug 2026 (bestätigt von Cy):** Bungee ist retired, wird nirgends mehr neu verwendet — auch nicht mehr als Markenschriftzug-Ersatz auf Social/Print. Ältere Assets, die noch Bungee zeigen, werden nicht rückwirkend zwingend ausgetauscht.
+- **Archivo Black:** bleibt, aber nur für grosse Headline-/Hero-Text-Elemente auf Social-Assets (z.B. die Haupt-Headline auf YouTube-Thumbnails, Radar-Nummer auf Cover-Grafiken) — nicht mehr durchgängig für ein ganzes Asset. Lebt im Website-Code weiter in `.cinema__*` (Cinema-Modus, `?cinema`) und `.radar-cover__*` (Radar-Cover-Bildgenerator für Social) — nicht im normalen UI.
+- **Für alles andere auf Social-Assets (Eyebrow-Zeilen, Meta-/Label-Zeilen wie Monat oder Radar-Nummer-Tag):** dieselben Website-Fonts wie im Abschnitt "Display/Body/Meta" oben — v.a. **JetBrains Mono** für Eyebrow-/Label-Zeilen (deckungsgleich mit deren Website-Rolle: "Eyebrow-Zeilen", "Radar-Nummern-Labels"). Kein separates Social-Font-System mehr parallel zur Website — nur Archivo Black als bewusste Ausnahme für die grosse Headline.
 
 ---
 
@@ -173,22 +191,14 @@ Loud doesn't mean lost.
 GRINLOUD is not a brand.
 It's a decision.
 
-Be you. Feel good. Go for it.
+Built on bass. Done with pure passion. Because we love house music.
 ```
 
 ---
 
 ## Website
 
-- **URL:** grinloud.com
-- **Hosting:** Cloudflare Pages
-- **Stack:** Static HTML (index.html + manifesto.html)
-- **Fonts Website:** Bungee (Titel) + DM Sans (Body)
-- **Struktur:**
-  - `index.html` — Homepage (Pink Hero, Smiley SVG, Ticker, Manifesto-Teaser, Vibe-Grid)
-  - `manifesto.html` — Vollständiges Manifesto (Black BG)
-  - `og-image.png` — 1200×630px Social Preview
-  - `logo-grinloud.svg` — Schriftzug SVG (transparent)
+> **Veraltet (v1.0-Stand, statische Seite bis Mai 2026).** Die Website wurde seither komplett neu als React-App gebaut ("Quiet Signal"-Redesign, Aug 2026). Aktuelle Struktur, Routing, Tech-Stack: siehe [GRINLOUD-COWORK-BRIEF.md](GRINLOUD-COWORK-BRIEF.md), Abschnitt 3. Dieser Abschnitt hier ist nur noch als historische Referenz stehengelassen.
 
 ---
 
@@ -220,4 +230,4 @@ Be you. Feel good. Go for it.
 
 ---
 
-*Zuletzt aktualisiert: April 2026 — v1.0*
+*Zuletzt aktualisiert: 2. August 2026 — v1.1 (Typografie/Logo/Website-Abschnitt an aktuellen Code-Stand angeglichen, siehe COWORK-BRIEF für Details)*

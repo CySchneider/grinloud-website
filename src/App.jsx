@@ -117,7 +117,7 @@ function App() {
   const todayStr = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Zurich' });
 
   // Determine which radar is currently "live" for regular visitors.
-  // Until RADAR unlocks (18:00 Zurich the evening before its liveDate — see
+  // Until RADAR unlocks (10:00 Zurich the Sunday before its liveDate — see
   // radarLive.js), fall back to the first previous radar.
   const currentRadar = window.GRINLOUD_DATA.RADAR;
   const radarActuallyLive = isRadarLive(currentRadar);

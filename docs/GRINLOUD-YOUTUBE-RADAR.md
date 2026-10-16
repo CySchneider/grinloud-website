@@ -69,8 +69,14 @@ auf «DANGER DANGER» (Dom Dolla, Solomun, Skepta) sperrte Radar 018 am Premiere
   Sony Music» = raus.
 - Mix vor der Premiere privat hochladen und warten, bis unter Einschränkungen «Keine» steht.
 
+**Erweitert am 14. Oktober 2026 — keine Major-Labels mehr:** Cy will grosse Labels nicht mehr unterstützen.
+Raus ist alles, was zu Sony, Universal (UMG) oder Warner (WMG) gehört, auch Sublabels und Labels mit
+Lizenz/Vertrieb über sie. Beispiele: Spinnin' Records / Spinnin' Deep (Warner), Warner Records, Atlantic,
+Parlophone, Polydor / Chaos, Interscope, Island, Virgin. Defected ist unabhängig (OK). Prüfung wie oben über
+die ℗-Zeile auf Spotify; bei unklarem Rechteinhaber (z.B. «powered by co:brand») lieber weglassen.
+
 ## Was gleich bleibt
-- Seit Radar 019: alle 14 Tage ein Radar mit 14 Tracks, Premiere jeden zweiten Sonntag um 18:00 (Zürich).
+- Seit Radar 019: alle 14 Tage ein Radar mit 14 Tracks, Premiere jeden zweiten Sonntag um 10:00 morgens (Zürich) — geändert am 16.10.2026, vorher 18:00.
 - Kuration: nur Neuerscheinungen, nichts zu Altes und nichts, was schon überall rauf und runter lief. Beatport Top 10 / Top 100 sind ausdrücklich erlaubt (geklärt 6.10.2026).
 - Thumbnail-Design bleibt (schwarz, Grin-Figur, Wiedererkennung der Serie).
 - Die täglichen Pick-of-the-Day-Videos sind eingestellt.

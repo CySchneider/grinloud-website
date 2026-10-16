@@ -121,6 +121,173 @@ const BG_VIDEOS = [
 // Videos distributed cyclically across the 26 available loops.
 const PICKS = [
 
+  // ── MUSIC RADAR 019 — 19 Oct – 01 Nov 2026 ─────────────────────────────────
+  {
+    id: 'pick-2026-11-01',
+    date: '2026-11-01',
+    title: "Steal The Show (Original Mix)",
+    artist: "2SLAV",
+    bpm: 130, key: 'F Major', label: "Black Lizard Records", release: '02 Oct 2026',
+    genre: 'Bass House', accent: 'blue',
+    info: "2SLAV closes Radar 019 on Black Lizard Records — 130 BPM of bass house that steals the show on the very last track.",
+    short: "Last track. Steals the show.",
+    links: { spotify: 'https://open.spotify.com/track/5HXe0OGByOucqXnAoqzR37', youtube: '#', beatport: '#', soundcloud: '#' }
+  },
+  {
+    id: 'pick-2026-10-31',
+    date: '2026-10-31',
+    title: "Never Crash (Extended Mix)",
+    artist: "RAFAEL CERATO",
+    bpm: 130, key: 'F Major', label: "Catch & Release", release: '02 Oct 2026',
+    genre: 'Bass House', accent: 'pink',
+    info: "Rafael Cerato is back on Catch & Release with \"Never Crash\" — Halloween night, 130 BPM, no brakes needed.",
+    short: "No brakes. No crash.",
+    funFact: "Rafael Cerato splits his time between Marseille and Ibiza — and \"Never Crash\" is already his second Catch & Release track on GRINLOUD after \"TCFS\" in Radar 011.",
+    links: { spotify: 'https://open.spotify.com/track/04yNxRlfSYO2hUhgOOx3Nb', youtube: '#', beatport: '#', soundcloud: '#' }
+  },
+  {
+    id: 'pick-2026-10-30',
+    date: '2026-10-30',
+    title: "Lost In Music (Original Mix)",
+    artist: "OLIVER HELDENS, WILL CLARKE",
+    bpm: 128, key: 'D Minor', label: "Époque", release: '01 Oct 2026',
+    genre: 'House', accent: 'yellow',
+    info: "Oliver Heldens and Will Clarke get lost together on Charlotte de Witte's Époque label — house music with a disco heart.",
+    short: "Get lost. Stay lost.",
+    funFact: "Oliver Heldens was just 19 when \"Gecko (Overdrive)\" with Becky Hill went to No. 1 in the UK singles chart in June 2014.",
+    links: { spotify: 'https://open.spotify.com/track/0gWzN2GodTViME3dP9AVVu', youtube: '#', beatport: '#', soundcloud: '#' }
+  },
+  {
+    id: 'pick-2026-10-29',
+    date: '2026-10-29',
+    title: "Deep Down (Original Mix)",
+    artist: "CHRIS DI PERRI, SIMES",
+    bpm: 128, key: 'G Minor', label: "Cocoa", release: '09 Oct 2026',
+    genre: 'Tech House', accent: 'orange',
+    info: "Chris Di Perri and Simes go \"Deep Down\" on Cocoa — a tech house groove that gets under your skin, not in your face.",
+    short: "Under your skin.",
+    links: { spotify: 'https://open.spotify.com/track/0jVkHcBsQ7GcDAdqHse2Hb', youtube: '#', beatport: '#', soundcloud: '#' }
+  },
+  {
+    id: 'pick-2026-10-28',
+    date: '2026-10-28',
+    title: "Disco Whoops (Extended Mix)",
+    artist: "FIRZA",
+    bpm: 131, key: 'Eb Major', label: "IN / ROTATION (Insomniac Records)", release: '11 Aug 2026',
+    genre: 'House', accent: 'green',
+    info: "London's FIRZA brings \"Disco Whoops\" to Insomniac's IN / ROTATION — 131 BPM of disco swing, the peak-time sweet spot of Radar 019.",
+    short: "Whoops. Peak time.",
+    funFact: "London-based FIRZA has had his tracks played by Marco Carola, Jamie Jones and Joseph Capriati — and has played Ushuaïa Ibiza.",
+    links: { spotify: 'https://open.spotify.com/track/53CEQFNvQMt1sZBpERLmB1', youtube: '#', beatport: '#', soundcloud: '#' }
+  },
+  {
+    id: 'pick-2026-10-27',
+    date: '2026-10-27',
+    title: "Red Button (Extended Mix)",
+    artist: "GENESI (ITA), DJAMMIN, FLOWDAN",
+    bpm: 127, key: 'Eb Major', label: "Disorder", release: '09 Oct 2026',
+    genre: 'Bass House', accent: 'blue',
+    info: "GENESI, Djammin and grime MC Flowdan push the \"Red Button\" on Disorder — 127 BPM of bass house with a voice up front.",
+    short: "Don't press it. Too late.",
+    funFact: "GENESI's \"Everything You Have Done (Meduza Edit)\" passed 65 million Spotify streams and made him the highest new entry in 1001Tracklists' Top 101 Producers of 2024.",
+    links: { spotify: 'https://open.spotify.com/track/1yDDPlPE0qNVpR1rPp7gZH', youtube: '#', beatport: '#', soundcloud: '#' }
+  },
+  {
+    id: 'pick-2026-10-26',
+    date: '2026-10-26',
+    title: "Hip Cats (Original Mix)",
+    artist: "JOE THOMAS (UK)",
+    bpm: 130, key: 'F Minor', label: "COPPADOS", release: '09 Oct 2026',
+    genre: 'Tech House', accent: 'pink',
+    info: "Joe Thomas (UK) is back with the \"Hip Cats\" EP on COPPADOS — cheeky, swinging and built for 130 BPM.",
+    short: "Cool cats only.",
+    funFact: "Joe Thomas (UK) already made Radar 015 with \"Double The Funk\" on Nervous Records — the NYC house label running strong since 1990.",
+    links: { spotify: 'https://open.spotify.com/track/2MJ9AXsWiKAUBys7beygkL', youtube: '#', beatport: '#', soundcloud: '#' }
+  },
+  {
+    id: 'pick-2026-10-25',
+    date: '2026-10-25',
+    title: "Haha (Extended Mix)",
+    artist: "REBOOT",
+    bpm: 129, key: 'Db Major', label: "Solid Grooves Raw", release: '09 Oct 2026',
+    genre: 'Tech House', accent: 'yellow',
+    info: "Frankfurt's Reboot lands on Solid Grooves Raw with \"Haha\" — a tech house roller that laughs last.",
+    short: "Laughs last.",
+    funFact: "Reboot (Frank Heinrich from Frankfurt) has run his own Rock N' Beats party at Ushuaïa, held a residency at Pacha Ibiza — and teaches electronic music production at the SAE Institute Frankfurt.",
+    links: { spotify: 'https://open.spotify.com/track/5XtTNpF1m7JIqGMsT22SWP', youtube: '#', beatport: '#', soundcloud: '#' }
+  },
+  {
+    id: 'pick-2026-10-24',
+    date: '2026-10-24',
+    title: "Ms. Jackson (Original Mix)",
+    artist: "N2N, AVILO",
+    bpm: 128, key: 'G Major', label: "South Of Saturn", release: '18 Sep 2026',
+    genre: 'Tech House', accent: 'orange',
+    info: "N2N and Avilo turn \"Ms. Jackson\" into 128 BPM of tech house on South Of Saturn — the mid-mix moment of Radar 019.",
+    short: "The mid-mix moment.",
+    funFact: "Billboard named N2N's 2018 Burning Man set one of the nine best sets of that year's festival — his sunrise sets there have had a devoted following ever since.",
+    links: { spotify: 'https://open.spotify.com/track/7tIHYiMnwXJFKMFfg1wKRm', youtube: '#', beatport: '#', soundcloud: '#' }
+  },
+  {
+    id: 'pick-2026-10-23',
+    date: '2026-10-23',
+    title: "Unf*ck Your Mind (Extended Mix)",
+    artist: "MARTEN HØRGER",
+    bpm: 130, key: 'E Major', label: "Catch & Release", release: '09 Oct 2026',
+    genre: 'Bass House', accent: 'green',
+    info: "Marten Hørger drops \"Unf*ck Your Mind\" on Catch & Release — 130 BPM of bass house that resets your head in under four minutes.",
+    short: "Four minutes. Full reset.",
+    funFact: "Marten Hørger produced the official PAROOKAVILLE Anthem 2026, \"Rave\" — and has a co-production with David Guetta, \"The Past, The Present, The Future\".",
+    links: { spotify: 'https://open.spotify.com/track/3Ccc7QTLZwsJoqa9j7unue', youtube: '#', beatport: '#', soundcloud: '#' }
+  },
+  {
+    id: 'pick-2026-10-22',
+    date: '2026-10-22',
+    title: "Burnin' Deep (Extended Mix)",
+    artist: "WH0",
+    bpm: 128, key: 'Ab Minor', label: "Toolroom", release: '02 Oct 2026',
+    genre: 'House', accent: 'blue',
+    info: "Wh0 returns to Toolroom with \"Burnin' Deep\" — six and a half minutes of house that keeps the fire low and the groove high.",
+    short: "Low fire. High groove.",
+    funFact: "Wh0 started in 2018 as an anonymous masked project — behind it is Robert Chetcuti of Rhythm Masters, who has since made records with Nile Rodgers and Armand Van Helden.",
+    links: { spotify: 'https://open.spotify.com/track/2w1hSWfQ6yl2OPyUdqXLNu', youtube: '#', beatport: '#', soundcloud: '#' }
+  },
+  {
+    id: 'pick-2026-10-21',
+    date: '2026-10-21',
+    title: "Bad Lil Things (Original Mix)",
+    artist: "ANNA WILDER",
+    bpm: 128, key: 'E Major', label: "ESSEntial.", release: '06 Oct 2026',
+    genre: 'Bass House', accent: 'pink',
+    info: "Anna Wilder lands on ESSEntial. with \"Bad Lil Things\" — 128 BPM of bass house that behaves badly in all the right ways.",
+    short: "Behaves badly. In the best way.",
+    links: { spotify: 'https://open.spotify.com/track/6GsAkxub9hvTa0AMgSHyOt', youtube: '#', beatport: '#', soundcloud: '#' }
+  },
+  {
+    id: 'pick-2026-10-20',
+    date: '2026-10-20',
+    title: "4Get The Girl (GUDFELLA & Jackie Hollander Extended Remix)",
+    artist: "ROUTE 94, GUDFELLA, JACKIE HOLLANDER",
+    bpm: 128, key: 'Gb Minor', label: "Defected", release: '09 Oct 2026',
+    genre: 'Tech House', accent: 'yellow',
+    info: "GUDFELLA and Jackie Hollander flip Route 94's \"4Get The Girl\" for Defected — a remix built for the moment the floor forgets everything else.",
+    short: "Forget the girl. Remember the groove.",
+    funFact: "Before Route 94 (Rowan Jones from Richmond, London) went straight to No. 1 in the UK with \"My Love\" feat. Jess Glynne in 2014, he made dubstep for Skrillex's OWSLA label under the name Dream.",
+    links: { spotify: 'https://open.spotify.com/track/50r1QvvSM5L6ya38IzzJV3', youtube: '#', beatport: '#', soundcloud: '#' }
+  },
+  {
+    id: 'pick-2026-10-19',
+    date: '2026-10-19',
+    title: "Flashing Lights (Extended Mix)",
+    artist: "TRACE (UZ), DISLA (UZ), DANIS (TS)",
+    bpm: 127, key: 'Gb Minor', label: "Lapsus Music", release: '25 Sep 2026',
+    genre: 'House', accent: 'orange',
+    info: "Trace, Disla and Danis open Radar 019 on Lapsus Music — 127 BPM of house that switches the lights on before the room is even full.",
+    short: "The lights go on. Radar 019 starts here.",
+    funFact: "Trace is the first touring DJ to come out of Uzbekistan — and in 2026 his track \"Good Time\" went to No. 1 on Beatport's House chart and No. 2 overall.",
+    links: { spotify: 'https://open.spotify.com/track/6T43o0Jt5xqTz78j5XVhg7', youtube: '#', beatport: '#', soundcloud: '#' }
+  },
+
   // ── MUSIC RADAR 018 — 09 Oct – 18 Oct 2026 ─────────────────────────────────
   {
     id: 'pick-2026-10-18',
@@ -3230,28 +3397,32 @@ const PICKS = [
 
 // ── CURRENT RADAR — 018 ────────────────────────────────────────────────────────────────────
 const RADAR = {
-  id: 'radar-018',
-  number: '018',
-  title: 'Music Radar 018',
-  subtitle: 'Danger Danger. Dance Anyway.',
-  cover: 'Music Radar Cover 018.jpg', // bereits ins Projekt-Root gelegt (aus "Neue Assets", auf 1501×1501 skaliert)
-  date: '09 OCT 2026',
-  liveDate: '2026-10-09', // public visibility date — same as first pick of this radar
-  nextDate: '19 OCT 2026',
-  youtubeId: 'SSplVtGvZ9o',
-  spotifyUrl: 'https://open.spotify.com/playlist/6ZMaUbFh8Fu8vh5wTkANVA',
-  duration: '26:53',
+  id: 'radar-019',
+  number: '019',
+  title: 'Music Radar 019',
+  subtitle: 'No Majors. Just Bangers.',
+  cover: 'Music Radar Cover 019.jpg', // im Projekt-Root (aus "Neue Assets", auf 1501×1501 skaliert)
+  date: '19 OCT 2026',
+  liveDate: '2026-10-19', // first pick of this radar; radar unlocks the Sunday before (radarLive.js)
+  nextDate: '02 NOV 2026',
+  youtubeId: 'KiPz0DFfbLA',
+  spotifyUrl: 'https://open.spotify.com/playlist/6a95daFsbCFalTUDcd1ao1',
+  duration: '42:36',
   tracks: [
-    { n: '01', title: 'Miami Vice (Extended Mix)',     artist: 'Mark Knight, DJ PP, James Hurr',    bpm: 126, key: 'F Minor',  genre: 'Tech House', cue: 'TBA' },
-    { n: '02', title: 'Control (Extended Mix)',        artist: 'Joseph Capriati, GENNARO',          bpm: 128, key: 'C Minor',  genre: 'House',      cue: 'TBA' },
-    { n: '03', title: '3D (Extended Mix)',             artist: 'NIIKO X SWAE, Luke Alexander',      bpm: 128, key: 'Eb Major', genre: 'Bass House', cue: 'TBA' },
-    { n: '04', title: 'Fancy Footwork (Extended Mix)', artist: 'Chromeo, Chris Lorenzo',            bpm: 130, key: 'F Minor',  genre: 'House',      cue: 'TBA' },
-    { n: '05', title: 'Souvenir (Original Mix)',       artist: 'Josh Baker, Rhys from the Sticks',  bpm: 132, key: 'A Minor',  genre: 'House',      cue: 'TBA' },
-    { n: '06', title: 'Come Get Up (Extended Mix)',    artist: 'Butch, Santos (IT)',                bpm: 126, key: 'E Minor',  genre: 'House',      cue: 'TBA' },
-    { n: '07', title: 'Act Up (Original Mix)',         artist: 'SEBS',                              bpm: 130, key: 'D Major',  genre: 'Tech House', cue: 'TBA' },
-    { n: '08', title: 'NO BABY (Original Mix)',        artist: 'Angel Heredia',                     bpm: 130, key: 'A Major',  genre: 'Tech House', cue: 'TBA' },
-    { n: '09', title: 'Mi Casa (Original Mix)',        artist: 'Patrick Topping',                   bpm: 131, key: 'B Major',  genre: 'Tech House', cue: 'TBA' },
-    { n: '10', title: 'PLEASE ME (Extended Mix)',      artist: 'Zoom.Like',                         bpm: 135, key: 'Eb Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '01', title: "Flashing Lights (Extended Mix)", artist: "DANIS (TS), Trace (UZ), DISLA (UZ)", bpm: 127, key: 'Gb Minor', genre: 'House', cue: 'TBA' },
+    { n: '02', title: "4Get The Girl (GUDFELLA & Jackie Hollander Extended Remix)", artist: "Route 94, GUDFELLA, Jackie Hollander", bpm: 128, key: 'Gb Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '03', title: "Bad Lil Things (Original Mix)", artist: "Anna Wilder", bpm: 128, key: 'E Major', genre: 'Bass House', cue: 'TBA' },
+    { n: '04', title: "Burnin' Deep (Extended Mix)", artist: "Wh0", bpm: 128, key: 'Ab Minor', genre: 'House', cue: 'TBA' },
+    { n: '05', title: "Unf*ck Your Mind (Extended Mix)", artist: "Marten Hørger", bpm: 130, key: 'E Major', genre: 'Bass House', cue: 'TBA' },
+    { n: '06', title: "Ms. Jackson (Original Mix)", artist: "Avilo, N2N", bpm: 128, key: 'G Major', genre: 'Tech House', cue: 'TBA' },
+    { n: '07', title: "Haha (Extended Mix)", artist: "Reboot", bpm: 129, key: 'Db Major', genre: 'Tech House', cue: 'TBA' },
+    { n: '08', title: "Hip Cats (Original Mix)", artist: "Joe Thomas (UK)", bpm: 130, key: 'F Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '09', title: "Red Button (Extended Mix)", artist: "Flowdan, GENESI (ITA), Djammin", bpm: 127, key: 'Eb Major', genre: 'Bass House', cue: 'TBA' },
+    { n: '10', title: "Disco Whoops (Extended Mix)", artist: "FIRZA", bpm: 131, key: 'Eb Major', genre: 'House', cue: 'TBA' },
+    { n: '11', title: "Deep Down (Original Mix)", artist: "Chris Di Perri, Simes", bpm: 128, key: 'G Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '12', title: "Lost In Music (Original Mix)", artist: "Will Clarke, Oliver Heldens", bpm: 128, key: 'D Minor', genre: 'House', cue: 'TBA' },
+    { n: '13', title: "Never Crash (Extended Mix)", artist: "Rafael Cerato", bpm: 130, key: 'F Major', genre: 'Bass House', cue: 'TBA' },
+    { n: '14', title: "Steal The Show (Original Mix)", artist: "2SLAV", bpm: 130, key: 'F Major', genre: 'Bass House', cue: 'TBA' },
   ]
 };
 
@@ -3259,6 +3430,31 @@ const RADAR = {
 // ── PREVIOUS RADARS — newest first ───────────────────────────────────────────
 // tracks arrays use same shape as RADAR.tracks: {n, title, artist, bpm, key, genre, cue}
 const PREVIOUS_RADARS = [
+  {
+    id: 'radar-018',
+    number: '018',
+    title: 'Music Radar 018',
+    subtitle: 'Danger Danger. Dance Anyway.',
+    cover: 'Music Radar Cover 018.jpg', // bereits ins Projekt-Root gelegt (aus "Neue Assets", auf 1501×1501 skaliert)
+    date: '09 OCT 2026',
+    liveDate: '2026-10-09', // public visibility date — same as first pick of this radar
+    nextDate: '19 OCT 2026',
+    youtubeId: 'SSplVtGvZ9o',
+    spotifyUrl: 'https://open.spotify.com/playlist/6ZMaUbFh8Fu8vh5wTkANVA',
+    duration: '26:53',
+    tracks: [
+      { n: '01', title: 'Miami Vice (Extended Mix)',     artist: 'Mark Knight, DJ PP, James Hurr',    bpm: 126, key: 'F Minor',  genre: 'Tech House', cue: 'TBA' },
+      { n: '02', title: 'Control (Extended Mix)',        artist: 'Joseph Capriati, GENNARO',          bpm: 128, key: 'C Minor',  genre: 'House',      cue: 'TBA' },
+      { n: '03', title: '3D (Extended Mix)',             artist: 'NIIKO X SWAE, Luke Alexander',      bpm: 128, key: 'Eb Major', genre: 'Bass House', cue: 'TBA' },
+      { n: '04', title: 'Fancy Footwork (Extended Mix)', artist: 'Chromeo, Chris Lorenzo',            bpm: 130, key: 'F Minor',  genre: 'House',      cue: 'TBA' },
+      { n: '05', title: 'Souvenir (Original Mix)',       artist: 'Josh Baker, Rhys from the Sticks',  bpm: 132, key: 'A Minor',  genre: 'House',      cue: 'TBA' },
+      { n: '06', title: 'Come Get Up (Extended Mix)',    artist: 'Butch, Santos (IT)',                bpm: 126, key: 'E Minor',  genre: 'House',      cue: 'TBA' },
+      { n: '07', title: 'Act Up (Original Mix)',         artist: 'SEBS',                              bpm: 130, key: 'D Major',  genre: 'Tech House', cue: 'TBA' },
+      { n: '08', title: 'NO BABY (Original Mix)',        artist: 'Angel Heredia',                     bpm: 130, key: 'A Major',  genre: 'Tech House', cue: 'TBA' },
+      { n: '09', title: 'Mi Casa (Original Mix)',        artist: 'Patrick Topping',                   bpm: 131, key: 'B Major',  genre: 'Tech House', cue: 'TBA' },
+      { n: '10', title: 'PLEASE ME (Extended Mix)',      artist: 'Zoom.Like',                         bpm: 135, key: 'Eb Minor', genre: 'Tech House', cue: 'TBA' },
+    ]
+  },
   {
     id: 'radar-017',
     number: '017',

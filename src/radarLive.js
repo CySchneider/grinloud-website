@@ -1,10 +1,10 @@
-// A Music Radar unlocks the evening BEFORE its liveDate, at 18:00
-// Europe/Zurich — that's when Cy starts the YouTube Premiere, while people
-// are still online (midnight gets no audience and no YouTube push).
+// A Music Radar unlocks the Sunday BEFORE its liveDate, at 10:00
+// Europe/Zurich — that's when Cy starts the YouTube Premiere (changed from
+// 18:00 to 10:00 on 16 Oct 2026, starting with Radar 019).
 // liveDate itself stays the date of the radar's first pick; only the radar's
 // public visibility moves earlier. Plain JS (no JSX) so the build-time
 // scripts/generate-static-pages.js can share it with the app.
-const RADAR_UNLOCK_HOUR = 18;
+const RADAR_UNLOCK_HOUR = 10;
 
 function zurichNow(now = new Date()) {
   const parts = Object.fromEntries(
@@ -46,8 +46,8 @@ function picksVisibleThroughDate(radar, previousRadars, now = new Date()) {
 
 
 // "NEXT DROP" label. radar.nextDate is the NEXT radar's liveDate (a Monday);
-// the mix itself premieres the evening before (Sunday, RADAR_UNLOCK_HOUR), so
-// show that: "19 OCT 2026" -> "SUN 18 OCT · 18:00".
+// the mix itself premieres the day before (Sunday, RADAR_UNLOCK_HOUR), so
+// show that: "19 OCT 2026" -> "SUN 18 OCT · 10:00".
 var DAYS = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
 var MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
 function radarDropLabel(nextDate) {

@@ -37,7 +37,7 @@ const posts = picks.map((p, i) => {
   if (p.funFact) lines.push('', '💡 ' + p.funFact);
   lines.push('', '▶️ Listen: https://grinloud.com/pick/' + p.date + '/?utm_source=whatsapp');
   if (i === picks.length - 1) {
-    lines.push('', 'That\'s Radar ' + radar.number + '. Full mix + playlist → https://grinloud.com/radar/' + radar.number + '/?utm_source=whatsapp', 'Next radar drops ' + fmtDate(new Date(Date.parse(end + 'T12:00:00Z') - 864e5).toISOString().slice(0, 10)) + ', 18:00.');
+    lines.push('', 'That\'s Radar ' + radar.number + '. Full mix + playlist → https://grinloud.com/radar/' + radar.number + '/?utm_source=whatsapp', 'Next radar drops ' + fmtDate(new Date(Date.parse(end + 'T12:00:00Z') - 864e5).toISOString().slice(0, 10)) + ', 10:00.');
   }
   return { date: p.date, text: lines.join('\n') };
 });

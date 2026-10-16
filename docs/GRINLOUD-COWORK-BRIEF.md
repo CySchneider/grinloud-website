@@ -1,7 +1,8 @@
 # GRINLOUD — CoWork Master Brief
-> Vollständige Referenz für Claude im CoWork-Projekt. Stand: 15. Juli 2026 (v2.0).
+> Vollständige Referenz für Claude im CoWork-Projekt. Stand: 2. August 2026 (v2.1).
 > Dieses Dokument ersetzt jede Erklärung. Einfach ins Projekt laden und loslegen.
 > Ersetzt v1.0 (Mai 2026) — die Website ist seither komplett neu gebaut (React-App statt statischer Einzelseiten).
+> v2.1 aktualisiert Abschnitt 3 (Design-System) nach dem "Quiet Signal"-Redesign — v2.0 beschrieb dort noch den Zwischenstand mit Video-Hintergrund/HomeB.jsx, der inzwischen wieder verworfen wurde.
 
 ---
 
@@ -12,8 +13,8 @@ Gründer und Kurator: **Cy Schneider** (Cyrill Schneider), Basel, Schweiz.
 
 GRINLOUD ist immer **in Grossbuchstaben** zu schreiben.
 
-**Mantra** (Reihenfolge unveränderlich):
-> Be you. Feel good. Go for it.
+**Brand Statement** (seit Juli 2026, ersetzt das alte Mantra):
+> Built on bass. Done with pure passion. Because we love house music.
 
 **Tagline:** House Music Curated Daily / spread good vibes
 
@@ -30,7 +31,7 @@ Die Website hat sich fundamental verändert: von einer statischen Radar-Seiten-S
 
 **Zwei Formate, ein Rhythmus:**
 1. **Pick of the Day** — jeden Tag ein einzelner, handverlesener Track. Die Homepage zeigt immer den heutigen Pick; man kann per Pfeiltasten/Swipe durch alle vergangenen Picks zurückblättern.
-2. **Music Radar** — alle 10 Tage, 10 Tracks als kuratierte Playlist mit eigenem Theme/Subtitle und Mixcloud/Spotify-Link.
+2. **Music Radar** — seit Radar 019 (18.10.2026) alle 14 Tage, fix jeden zweiten Sonntag (YouTube-Premiere 10:00 Zürich, seit 16.10.2026 — vorher 18:00), 14 Tracks als kuratierte Playlist mit eigenem Theme/Subtitle und Spotify-Link. `liveDate` = der Montag danach (Track 01 = Pick dieses Montags, Track 14 = Pick des Sonntags, an dem das nächste Radar erscheint). Vorher (bis Radar 018): alle 10 Tage, 10 Tracks.
 
 **Genres:** House · Tech House · Progressive House · Bass House (gelegentlich Mainstage/Festival-Anthems als Ausreisser, siehe Radar 009)
 **BPM-Range:** 124–132 (ideal), bis 134 ausnahmsweise
@@ -96,15 +97,18 @@ Jeder Pick und jeder Radar hat eine **statisch vorgebaute** `index.html` unter `
 - `https://grinloud.com/radar/0XX/` — je einer pro veröffentlichtem Radar (aktuell 001–009)
 - `https://grinloud.com/pick/YYYY-MM-DD/` — je einer pro veröffentlichtem Pick (aktuell 90 Picks, 22. Apr – 20. Jul 2026)
 
-### Homepage-Struktur (Variante A, Default)
-Video-Loop-Hintergrund (thematisch passend zum Radar-Zyklus) mit Farbfilter + Vignette → "PICK OF THE DAY · Datum"-Pill → Spotify-Cover → riesiger Track-Titel (clamp-skaliert) → Artist → Genre/BPM/Key → "GRINLOUD SAYS"-Zitat-Block → Play-Preview-Button + Streaming-Links (Spotify/YouTube/Beatport, SoundCloud ausgeblendet) + Share-Button → GRINLOUD-Brand-Footer. Links/rechts Pfeile zum Blättern durch Picks. Es gibt eine **Variante B** (`HomeB.jsx`), umschaltbar im Tweaks-Panel — noch in Iteration.
+### Homepage-Struktur ("Quiet Signal", seit Aug 2026 — löst die alte HomeA/HomeB-Variante ab)
+Flaches, off-white Layout, **kein** Video-/Farb-Hintergrund mehr (das war der Zwischenstand v2.0). Cover links, Text rechts (stapelt auf Mobile): Eyebrow "● PICK OF THE DAY — Datum" (Punkt in der Pick-Akzentfarbe) → Spotify-Cover → Track-Titel (Space Grotesk, cqw-skaliert) → Artist-Foto + Name + Meta-Zeile (BPM · Key · Label · Genre · Release, schlichter Text statt Boxen) → Trennlinie → swipebarer "GRINLOUD SAYS"/"FUN FACT"-Slider → Play-Preview + Streaming-Links (Spotify/YouTube/Beatport) + Share-Button → Footer-Zeile (← PREV / NEXT →, Link zum aktuellen Radar) → Legal-Footer. Pfeile links/rechts zum Blättern durch Picks. `HomeB.jsx` existiert nicht mehr — nur noch `Home.jsx`.
+
+Der Video-Loop-Hintergrund lebt weiter, aber nur noch im **Cinema-Modus** (`?cinema`, `Cinema.jsx`) — nicht mehr auf der Standard-Homepage.
 
 ### Design-System aktuell
-- **Akzentfarben (Neon-Palette):** Pink `#FF1F8F` (primär) · Yellow `#FFE600` · Blue `#00C2FF` · Green `#39FF14` · Orange `#FF6200` — jeder Pick hat eine feste Akzentfarbe, die beim Wechsel automatisch übernommen wird
-- **Fonts:** Archivo Black (Headlines/Radar-Nummer) · Space Grotesk (Body/UI) · JetBrains Mono (Meta/Labels/Legal-Seiten) · UnifrakturMaguntia (vereinzelt, dekorativ) — **Bungee ist nicht mehr die Haupt-Headline-Schrift**, das war v1.0
-- **Hintergrund-Videos:** Pool von kurzen Loop-Clips (Grok-generiert + thematische Serien: Parkhaus, Ibiza, Drive-Thru, Partyboat, Stadion — je einer Serie pro Radar-Zyklus), zyklisch den Picks zugewiesen
-- **Logo:** `Logo GRINLOUD Smiley Yellow black.svg/png` als `<img>`-Tag, klickbar mit zufälliger Mini-Animation (bounce/wobble/spin/shake/heartbeat/flip/squish/nod/pop/dizzy)
-- **Tweaks-Panel** (`?` im Code, sichtbar im Dev/Admin): Live-Editor für Homepage-Variante, Akzentfarbe, Video-Overlay-Opacity, Titel-Skalierung, Info-Dichte (minimal/regular/comfy), Logo-Position (top/corner/big) — Werte werden als `TWEAK_DEFAULTS` in `App.jsx` persistiert
+- **Akzentfarben (Neon-Palette):** Pink `#FF1F8F` (primär) · Yellow `#FFE600` · Blue `#00C2FF` · Green `#39FF14` · Orange `#FF6200` — jeder Pick hat eine feste Akzentfarbe. Im "Quiet Signal"-UI wird sie nur noch dezent eingesetzt (Eyebrow-Punkt, Farbe des "GRINLOUD SAYS"-Label-Chips), nicht mehr als Flächenfarbe
+- **Fonts (Website-UI, `--qs-*`-Tokens in `styles.css`):** Space Grotesk = Headlines (`--qs-display`: Track-Titel, Radar-Nummer, Archiv-/Modal-Titel) · DM Sans = Fliesstext/Body (`--qs-body`, **globaler Default** via `html, body { font-family: var(--qs-body) }`) · JetBrains Mono = Meta/Labels/Legal (`--qs-mono`) · UnifrakturMaguntia = Wordmark-Klartext "grinloud.com" im Header (`--qs-wordmark`, **primäre** Verwendung, nicht mehr "vereinzelt/dekorativ")
+- **Archivo Black lebt weiter**, aber nur noch in `.cinema__*` (Cinema-Modus) und `.radar-cover__*` (Instagram-Radar-Cover-Generator, `RadarCover.jsx`) — nicht im normalen Website-UI. Bungee taucht im aktuellen Website-Code gar nicht mehr auf, bleibt aber für Social/Print gültig
+- **Hintergrund-Videos:** Pool von kurzen Loop-Clips (Grok-generiert + thematische Serien: Parkhaus, Ibiza, Drive-Thru, Partyboat, Stadion, Beach — je einer Serie pro Radar-Zyklus), nur noch im Cinema-Modus sichtbar, nicht mehr auf der Standard-Homepage
+- **Logo:** `grinloud-smiley-2026.png` als `<img>`-Tag (kein Border/Shadow mehr), klickbar mit zufälliger Mini-Animation (bounce/wobble/spin/shake/heartbeat/flip/squish/nod/pop/dizzy). Wortmarke daneben = Klartext in UnifrakturMaguntia, nicht mehr die SVG-Logotype — siehe grinloud-brand.md
+- **Tweaks-Panel** (`?` im Code, sichtbar im Dev/Admin): reduziert auf Akzentfarbe (`bgColor`), Titel-Skalierung (`typeScale`), Info-Dichte (`density`: minimal/regular/comfy) — Homepage-Variante, Video-Overlay-Opacity und Logo-Position sind aus `TWEAK_DEFAULTS` (`App.jsx`) verschwunden, weil die zugehörigen Features (HomeB, Standard-Video-BG, Logo-Positionswahl) selbst weggefallen sind
 
 ---
 
@@ -122,8 +126,10 @@ Video-Loop-Hintergrund (thematisch passend zum Radar-Zyklus) mit Farbfilter + Vi
 | 007 | 21 Jun 2026 | "Say Please. Manners Optional." | Drive-Thru-Serie |
 | 008 | 01 Jul 2026 | "Slow Burn. Still Bangs." | Partyboat-Serie |
 | 009 | 11 Jul 2026 | "Ten tracks. One pulse." | Stadion-Serie |
+| 010 | 21 Jul 2026 | "Low Tide. High Vibe." | Beach with Parrot-Serie |
+| 011 | 31 Jul 2026 | "Tide's Back In. Turn It Up." | Beach Bonfire-Serie (nachts, Neon/Disco-Akzente, Acid-House-Print-Outfit) |
 
-Radar 009 ist aktuell live (bis ca. 21. Jul 2026, dann Radar 010).
+Radar 011 ist aktuell live. Hinweis: intern/redaktionell als "August Mix" bezeichnet, obwohl Startdatum noch Ende Juli liegt — bei Monatsangaben (Titel, Tags, Beschreibungen) "August 2026" verwenden, nicht Juli.
 
 ### Pick of the Day
 - **90 Picks** durchgehend seit 22. April 2026, ein Track pro Tag, keine Lücken
@@ -165,11 +171,12 @@ Eigene Ansicht mit zwei Tabs: "PICKS OF THE DAY" (Grid aller vergangenen Picks, 
 - **DM Sans** — Body/UI in Brand-Assets ausserhalb der Website
 - **DM Mono** — Badges, Meta-Labels, Nummern
 
-### Logo-Regeln (KRITISCH)
-- Der GRINLOUD-Schriftzug ist ein **proprietärer SVG-Pfad** — niemals durch Bungee oder anderen Font ersetzen
-- Aktuelle Logo-Datei auf der Website: `Logo GRINLOUD Smiley Yellow black.svg/png`
+### Logo-Regeln
+- **Update Aug 2026 (bestätigt von Cy):** Auf der Website ist die Wortmarke seither Klartext "grinloud.com" in UnifrakturMaguntia (Google Font) — löst die alte "SVG-Pfad, nie durch Font ersetzen"-Regel für den Website-Header ab
+- Aktuelle Logo-Datei auf der Website: `grinloud-smiley-2026.png` (nur der Smiley, kein Border/Shadow mehr)
 - Smiley = immer als `<img>`-Tag einbetten — **nie** als inline SVG manipulieren, keine Transforms, kein schwarzer Kreis-Border
 - Kein Verzerren, Rotieren, Recolouring ausserhalb der Palette
+- Für Social/Print/Merch: ältere SVG-Logotype-Dateien liegen evtl. noch bereit, werden im Website-Code aber nicht mehr referenziert — vor Wiederverwendung Optik gegenchecken
 
 ### GRINLOUD in Text (zweifarbig, Bungee)
 - Auf Pink: GRIN=#FFE600, LOUD=#0A0A0A
@@ -248,7 +255,7 @@ Loud doesn't mean lost.
 GRINLOUD is not a brand.
 It's a decision.
 
-Be you. Feel good. Go for it.
+Built on bass. Done with pure passion. Because we love house music.
 ```
 
 ---
@@ -261,8 +268,9 @@ Be you. Feel good. Go for it.
 - Kein Dance/Pop (auch wenn House-ähnlich)
 - Kein Electro House
 - BPM >135 = zu schnell
-- Tracks älter als ~6 Monate vermeiden (ausser Classics mit klarem Grund)
+- **Alter (präzisiert von Cy, 6.10.2026):** Ziel: wirklich neu und trending — Releases der letzten ~4 Wochen (max. 6 Wochen); absolute Obergrenze 3–4 Monate (ausser Classics mit klarem Grund). Trending/Charts (auch Beatport Top 10/100) sind ausdrücklich OK, solange der Track frisch ist und nicht schon überall rauf und runter lief
 - Bass House ≠ Electro — genau prüfen
+- **Keine Major-Labels (seit 14.10.2026):** nichts von Sony, Universal oder Warner inkl. Sublabels/Lizenzen — immer ℗-Zeile auf Spotify prüfen. Details: `docs/GRINLOUD-YOUTUBE-RADAR.md`
 
 **Qualitätsmerkmale:** Dancefloor-tauglich · Energie · Groove · Charakter · Mix-Kompatibilität
 **Referenz-Artists:** Dom Dolla · James Hype · Vintage Culture · John Summit · Anyma · ANOTR · Odd Mob · Chris Lorenzo · Mau P · CID · Green Velvet
@@ -282,6 +290,8 @@ Be you. Feel good. Go for it.
 | E-Mail (Pick)  | pick@grinloud.com (Newsletter-Absender)                             |
 | Cy Instagram   | @journal.of.cy                                                       |
 | Cy Suno        | @cyslowdown                                                          |
+
+**YouTube-Radar-Titel & -Beschreibungen (seit 6.10.2026):** immer nach `docs/GRINLOUD-YOUTUBE-RADAR.md` — Muster `[Genre] Mix [Monat Jahr] – [2–3 Artists] | GRINLOUD Radar 0XX`. Altes «Best New … Picks | GRINLOUD Music Radar 0XX — Slogan» ist abgeschafft, ebenso A/B-Titeltests und die täglichen Pick-of-the-Day-Videos.
 
 ---
 

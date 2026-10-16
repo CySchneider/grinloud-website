@@ -22,6 +22,8 @@ Requires `SPOTIFY_CLIENT_ID` / `SPOTIFY_CLIENT_SECRET` in a local `.env` file (g
 
 ## Fun facts + artist social handles (research required, never invent)
 
+> **Update 16.10.2026 (Cy):** Artist social handles (`artistInstagram`, `artistTiktok`, `instagram`/`tiktok` in `coArtists`) are **no longer researched or added** for new picks — the daily Instagram posts where artists got tagged were stopped in Sept 2026. Only `funFact` is still researched (it shows on the website). The handle instructions below are kept for reference only.
+
 For every new pick added to `PICKS`, also research and add for the **primary** artist (the one `artistName`/`artistImage` is of):
 
 - `funFact` — 1–2 sentences, verifiable (label history, chart result, notable collab, artist milestone). Same tone as `info`: direct, no marketing speak. Only ever written for the primary artist, not co-artists.
