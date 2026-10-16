@@ -12,7 +12,7 @@ This populates each new pick's `artistName` / `artistImage` fields from Spotify,
 
 **Collab tracks (2+ credited artists):** the script also writes a `coArtists: [{ name, image }, ...]` array — one entry per additional artist Spotify credits on the track, each with their own photo. This is what makes `/?social` show a photo block for every artist on a collab pick, not just the primary one.
 
-It's safe to re-run any time; it regenerates every pick's `artistName`/`artistImage`/`coArtists` (name + image only), not just missing ones. Re-running preserves any `instagram`/`tiktok` you've hand-added to a `coArtists` entry (matched by name) — the script never invents or overwrites those.
+By default it only fetches picks that have **no `artistImage` yet** (the new ones) — about 3 Spotify requests per new pick. `--all` regenerates every pick's `artistName`/`artistImage`/`coArtists`, but costs several hundred single requests: re-fetching the whole archive got the Spotify app rate-limited for 24h on 16.10.2026, so don't use `--all` unless existing photos really need refreshing, and never run it twice in a row. If Spotify returns any error other than 404 (e.g. 429 rate limit), the script aborts without touching `data.js`; it never clears existing fields. Re-running preserves any `instagram`/`tiktok` you've hand-added to a `coArtists` entry (matched by name) — the script never invents or overwrites those.
 
 Requires `SPOTIFY_CLIENT_ID` / `SPOTIFY_CLIENT_SECRET` in a local `.env` file (gitignored) — see the script's header comment for one-time setup steps if `.env` is missing.
 

@@ -35,10 +35,19 @@
 //        SPOTIFY_CLIENT_SECRET=xxxx
 //
 // Run: node scripts/fetch-artist-images.mjs
-// Regenerates EVERY pick's artistName/artistImage/coArtists (not just
-// missing ones) — safe to re-run any time. A pick is only left without a
-// primary image if its Spotify link is missing/unparseable, or the credited
-// artist has no photo on Spotify at all.
+// Only fetches picks that have no `artistImage` yet (i.e. newly added ones) —
+// ~3 Spotify requests per new pick instead of ~450 for the whole archive.
+// Every request is a single call (see fetchByIds), and re-fetching all of
+// them on each run got this app rate-limited for 24h (Oct 2026).
+//
+// Run: node scripts/fetch-artist-images.mjs --all
+// Regenerates EVERY pick's artistName/artistImage/coArtists. Only needed if
+// existing photos must be refreshed; costs several hundred requests.
+//
+// Safety: if Spotify answers anything other than 200 or 404 (rate limit 429,
+// auth error, outage), the script aborts WITHOUT writing data.js. A pick
+// whose lookup finds nothing keeps whatever fields it already has — the
+// script never clears existing data.
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
@@ -83,6 +92,8 @@ const DELAY_MS = 60;
 // return 403 Forbidden for this app's access tier — the singular
 // /v1/tracks/{id} and /v1/artists/{id} endpoints work fine, just one
 // request per item instead of one per 50.
+// 404 = genuinely unknown id (skipped). Any other failure throws, so main()
+// never reaches writeFileSync with half-empty results.
 async function fetchByIds(ids, token, kind) {
   const map = new Map();
   for (const id of ids) {
@@ -91,6 +102,14 @@ async function fetchByIds(ids, token, kind) {
     });
     await sleep(DELAY_MS);
     if (res.ok) map.set(id, await res.json());
+    else if (res.status !== 404) {
+      const retry = res.headers.get('retry-after');
+      throw new Error(
+        `Spotify returned ${res.status} for ${kind}/${id}` +
+        (retry ? ` (retry after ${Math.ceil(retry / 3600)}h, ~${new Date(Date.now() + retry * 1000).toLocaleString()})` : '') +
+        `.\nAborted — data.js was NOT modified.`
+      );
+    }
   }
   return map;
 }
@@ -161,10 +180,13 @@ async function main() {
     }
   }
 
-  console.log(`${jobs.length} picks total.\n`);
+  const all = process.argv.includes('--all');
+  const allJobs = jobs;
+  const targets = all ? allJobs : allJobs.filter((j) => j.imageLine == null);
+  console.log(`${allJobs.length} picks total, ${targets.length} to fetch${all ? ' (--all)' : ' (missing artistImage)'}.\n`);
+  if (!targets.length) { console.log('Nothing to do.'); return; }
 
-  const withTrack = jobs.filter((j) => j.trackId);
-  const noTrack = jobs.filter((j) => !j.trackId);
+  const withTrack = targets.filter((j) => j.trackId);
 
   console.log(`Fetching ${withTrack.length} tracks from Spotify...`);
   const trackIds = [...new Set(withTrack.map((j) => j.trackId))];
@@ -187,22 +209,18 @@ async function main() {
   const edits = []; // { atLine, kind: 'remove' | 'removeRange', count? } | { atLine, kind: 'insert', text }
   const misses = [];
 
-  for (const job of jobs) {
+  for (const job of targets) {
     process.stdout.write(`${job.id}  ${(job.artist || '?').padEnd(32)} `);
 
-    if (job.coArtistsStart != null) edits.push({ atLine: job.coArtistsStart, kind: 'removeRange', count: job.coArtistsEnd - job.coArtistsStart + 1 });
-    if (job.imageLine != null) edits.push({ atLine: job.imageLine, kind: 'remove' });
-    if (job.nameLine != null) edits.push({ atLine: job.nameLine, kind: 'remove' });
-
     if (!job.trackId) {
-      console.log('no parseable Spotify track link — clearing field');
+      console.log('no parseable Spotify track link — left unchanged');
       misses.push({ ...job, reason: 'no Spotify track link' });
       continue;
     }
     const track = tracksById.get(job.trackId);
     if (!track) {
-      console.log('track not found on Spotify — clearing field');
-      misses.push({ ...job, reason: 'track lookup failed' });
+      console.log('track not found on Spotify (404) — left unchanged');
+      misses.push({ ...job, reason: 'track not found' });
       continue;
     }
     const credits = track.artists || [];
@@ -210,10 +228,15 @@ async function main() {
     const primary = primaryCredit && artistsById.get(primaryCredit.id);
     const primaryImage = primary?.images?.[0];
     if (!primaryImage) {
-      console.log(`${primaryCredit?.name ?? 'unknown'} has no photo on Spotify — clearing field`);
+      console.log(`${primaryCredit?.name ?? 'unknown'} has no photo on Spotify — left unchanged`);
       misses.push({ ...job, reason: `${primaryCredit?.name ?? 'unknown'} has no Spotify photo` });
       continue;
     }
+
+    // Only now that a replacement exists, drop the old fields.
+    if (job.coArtistsStart != null) edits.push({ atLine: job.coArtistsStart, kind: 'removeRange', count: job.coArtistsEnd - job.coArtistsStart + 1 });
+    if (job.imageLine != null) edits.push({ atLine: job.imageLine, kind: 'remove' });
+    if (job.nameLine != null) edits.push({ atLine: job.nameLine, kind: 'remove' });
 
     const indent = lines[job.linksLine].match(/^(\s*)/)[1];
     const insertLines = [
@@ -259,9 +282,9 @@ async function main() {
   writeFileSync(DATA_PATH, lines.join('\n'));
 
   const setCount = edits.filter((e) => e.kind === 'insert').length;
-  console.log(`\nDone. ${setCount} picks updated with artist photo(s), ${misses.length} cleared (no confident match).`);
+  console.log(`\nDone. ${setCount} picks updated with artist photo(s), ${misses.length} left unchanged (no match).`);
   if (misses.length) {
-    console.log(`\nPicks now without an image (add manually if you have a preferred photo URL):`);
+    console.log(`\nPicks not updated (add manually if you have a preferred photo URL):`);
     for (const m of misses) console.log(`  - ${m.id}: ${m.artist} (${m.reason})`);
   }
 }
