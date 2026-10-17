@@ -131,6 +131,8 @@ const PICKS = [
     genre: 'Bass House', accent: 'blue',
     info: "2SLAV closes Radar 019 on Black Lizard Records — 130 BPM of bass house that steals the show on the very last track.",
     short: "Last track. Steals the show.",
+    artistName: '2SLAV',
+    artistImage: 'https://i.scdn.co/image/ab6761610000e5ebc7ca05939379558a11b20cc1',
     links: { spotify: 'https://open.spotify.com/track/5HXe0OGByOucqXnAoqzR37', youtube: '#', beatport: '#', soundcloud: '#' }
   },
   {
@@ -143,6 +145,8 @@ const PICKS = [
     info: "Rafael Cerato is back on Catch & Release with \"Never Crash\" — Halloween night, 130 BPM, no brakes needed.",
     short: "No brakes. No crash.",
     funFact: "Rafael Cerato splits his time between Marseille and Ibiza — and \"Never Crash\" is already his second Catch & Release track on GRINLOUD after \"TCFS\" in Radar 011.",
+    artistName: 'Rafael Cerato',
+    artistImage: 'https://i.scdn.co/image/ab6761610000e5eb915109627c0a0aa3fb217fd2',
     links: { spotify: 'https://open.spotify.com/track/04yNxRlfSYO2hUhgOOx3Nb', youtube: '#', beatport: '#', soundcloud: '#' }
   },
   {
@@ -155,6 +159,11 @@ const PICKS = [
     info: "Oliver Heldens and Will Clarke get lost together on Charlotte de Witte's Époque label — house music with a disco heart.",
     short: "Get lost. Stay lost.",
     funFact: "Oliver Heldens was just 19 when \"Gecko (Overdrive)\" with Becky Hill went to No. 1 in the UK singles chart in June 2014.",
+    artistName: 'Oliver Heldens',
+    artistImage: 'https://i.scdn.co/image/ab6761610000e5ebe0de3617061247aa35ff7865',
+    coArtists: [
+      { name: 'Will Clarke', image: 'https://i.scdn.co/image/ab6761610000e5ebd5fbee1236a791a11b1a3181' },
+    ],
     links: { spotify: 'https://open.spotify.com/track/0gWzN2GodTViME3dP9AVVu', youtube: '#', beatport: '#', soundcloud: '#' }
   },
   {
@@ -166,6 +175,11 @@ const PICKS = [
     genre: 'Tech House', accent: 'orange',
     info: "Chris Di Perri and Simes go \"Deep Down\" on Cocoa — a tech house groove that gets under your skin, not in your face.",
     short: "Under your skin.",
+    artistName: 'Chris Di Perri',
+    artistImage: 'https://i.scdn.co/image/ab6761610000e5eb6b081403200092b523a5227c',
+    coArtists: [
+      { name: 'Simes', image: 'https://i.scdn.co/image/ab6761610000e5eb047de4811a22c07c20ba1102' },
+    ],
     links: { spotify: 'https://open.spotify.com/track/0jVkHcBsQ7GcDAdqHse2Hb', youtube: '#', beatport: '#', soundcloud: '#' }
   },
   {
@@ -178,6 +192,8 @@ const PICKS = [
     info: "London's FIRZA brings \"Disco Whoops\" to Insomniac's IN / ROTATION — 131 BPM of disco swing, the peak-time sweet spot of Radar 019.",
     short: "Whoops. Peak time.",
     funFact: "London-based FIRZA has had his tracks played by Marco Carola, Jamie Jones and Joseph Capriati — and has played Ushuaïa Ibiza.",
+    artistName: 'FIRZA',
+    artistImage: 'https://i.scdn.co/image/ab6761610000e5eb0ab464693b7956fb1d3aaf0a',
     links: { spotify: 'https://open.spotify.com/track/53CEQFNvQMt1sZBpERLmB1', youtube: '#', beatport: '#', soundcloud: '#' }
   },
   {
@@ -190,6 +206,12 @@ const PICKS = [
     info: "GENESI, Djammin and grime MC Flowdan push the \"Red Button\" on Disorder — 127 BPM of bass house with a voice up front.",
     short: "Don't press it. Too late.",
     funFact: "GENESI's \"Everything You Have Done (Meduza Edit)\" passed 65 million Spotify streams and made him the highest new entry in 1001Tracklists' Top 101 Producers of 2024.",
+    artistName: 'GENESI',
+    artistImage: 'https://i.scdn.co/image/ab6761610000e5ebd8ca415eb84795f2fd696dee',
+    coArtists: [
+      { name: 'Djammin', image: 'https://i.scdn.co/image/ab6761610000e5ebc0232defa26f92d794acebc6' },
+      { name: 'Flowdan', image: 'https://i.scdn.co/image/ab6761610000e5eb7a9a29bdf06006aa3686c323' },
+    ],
     links: { spotify: 'https://open.spotify.com/track/1yDDPlPE0qNVpR1rPp7gZH', youtube: '#', beatport: '#', soundcloud: '#' }
   },
   {
@@ -202,6 +224,8 @@ const PICKS = [
     info: "Joe Thomas (UK) is back with the \"Hip Cats\" EP on COPPADOS — cheeky, swinging and built for 130 BPM.",
     short: "Cool cats only.",
     funFact: "Joe Thomas (UK) already made Radar 015 with \"Double The Funk\" on Nervous Records — the NYC house label running strong since 1990.",
+    artistName: 'Joe Thomas (UK)',
+    artistImage: 'https://i.scdn.co/image/ab6761610000e5eb9db64108e297d8d7bc517382',
     links: { spotify: 'https://open.spotify.com/track/2MJ9AXsWiKAUBys7beygkL', youtube: '#', beatport: '#', soundcloud: '#' }
   },
   {
@@ -214,6 +238,8 @@ const PICKS = [
     info: "Frankfurt's Reboot lands on Solid Grooves Raw with \"Haha\" — a tech house roller that laughs last.",
     short: "Laughs last.",
     funFact: "Reboot (Frank Heinrich from Frankfurt) has run his own Rock N' Beats party at Ushuaïa, held a residency at Pacha Ibiza — and teaches electronic music production at the SAE Institute Frankfurt.",
+    artistName: 'Reboot',
+    artistImage: 'https://i.scdn.co/image/ab6761610000e5ebadfed662e6aa262f6b0c9790',
     links: { spotify: 'https://open.spotify.com/track/5XtTNpF1m7JIqGMsT22SWP', youtube: '#', beatport: '#', soundcloud: '#' }
   },
   {
@@ -226,6 +252,11 @@ const PICKS = [
     info: "N2N and Avilo turn \"Ms. Jackson\" into 128 BPM of tech house on South Of Saturn — the mid-mix moment of Radar 019.",
     short: "The mid-mix moment.",
     funFact: "Billboard named N2N's 2018 Burning Man set one of the nine best sets of that year's festival — his sunrise sets there have had a devoted following ever since.",
+    artistName: 'N2N',
+    artistImage: 'https://i.scdn.co/image/ab6761610000e5eb675e66631a5d96813959793c',
+    coArtists: [
+      { name: 'Avilo', image: 'https://i.scdn.co/image/ab6761610000e5ebf678b963ff62b38f32be262d' },
+    ],
     links: { spotify: 'https://open.spotify.com/track/7tIHYiMnwXJFKMFfg1wKRm', youtube: '#', beatport: '#', soundcloud: '#' }
   },
   {
@@ -238,6 +269,8 @@ const PICKS = [
     info: "Marten Hørger drops \"Unf*ck Your Mind\" on Catch & Release — 130 BPM of bass house that resets your head in under four minutes.",
     short: "Four minutes. Full reset.",
     funFact: "Marten Hørger produced the official PAROOKAVILLE Anthem 2026, \"Rave\" — and has a co-production with David Guetta, \"The Past, The Present, The Future\".",
+    artistName: 'Marten Hørger',
+    artistImage: 'https://i.scdn.co/image/ab6761610000e5eb34d66d712d54b45046a7be6b',
     links: { spotify: 'https://open.spotify.com/track/3Ccc7QTLZwsJoqa9j7unue', youtube: '#', beatport: '#', soundcloud: '#' }
   },
   {
@@ -250,6 +283,8 @@ const PICKS = [
     info: "Wh0 returns to Toolroom with \"Burnin' Deep\" — six and a half minutes of house that keeps the fire low and the groove high.",
     short: "Low fire. High groove.",
     funFact: "Wh0 started in 2018 as an anonymous masked project — behind it is Robert Chetcuti of Rhythm Masters, who has since made records with Nile Rodgers and Armand Van Helden.",
+    artistName: 'Wh0',
+    artistImage: 'https://i.scdn.co/image/ab6761610000e5ebeaff185f7acf5f894990e20e',
     links: { spotify: 'https://open.spotify.com/track/2w1hSWfQ6yl2OPyUdqXLNu', youtube: '#', beatport: '#', soundcloud: '#' }
   },
   {
@@ -261,6 +296,8 @@ const PICKS = [
     genre: 'Bass House', accent: 'pink',
     info: "Anna Wilder lands on ESSEntial. with \"Bad Lil Things\" — 128 BPM of bass house that behaves badly in all the right ways.",
     short: "Behaves badly. In the best way.",
+    artistName: 'Anna Wilder',
+    artistImage: 'https://i.scdn.co/image/ab6761610000e5ebf1f60f7fd28f7d71df653dda',
     links: { spotify: 'https://open.spotify.com/track/6GsAkxub9hvTa0AMgSHyOt', youtube: '#', beatport: '#', soundcloud: '#' }
   },
   {
@@ -273,6 +310,12 @@ const PICKS = [
     info: "GUDFELLA and Jackie Hollander flip Route 94's \"4Get The Girl\" for Defected — a remix built for the moment the floor forgets everything else.",
     short: "Forget the girl. Remember the groove.",
     funFact: "Before Route 94 (Rowan Jones from Richmond, London) went straight to No. 1 in the UK with \"My Love\" feat. Jess Glynne in 2014, he made dubstep for Skrillex's OWSLA label under the name Dream.",
+    artistName: 'Route 94',
+    artistImage: 'https://i.scdn.co/image/ab6761610000e5eb33f4f47b1ac051a5461dc40e',
+    coArtists: [
+      { name: 'GUDFELLA', image: 'https://i.scdn.co/image/ab6761610000e5eb7687226a794cb27175b9079f' },
+      { name: 'Jackie Hollander', image: 'https://i.scdn.co/image/ab6761610000e5eb04730d14f2dacff8566b8c6e' },
+    ],
     links: { spotify: 'https://open.spotify.com/track/50r1QvvSM5L6ya38IzzJV3', youtube: '#', beatport: '#', soundcloud: '#' }
   },
   {
@@ -285,6 +328,12 @@ const PICKS = [
     info: "Trace, Disla and Danis open Radar 019 on Lapsus Music — 127 BPM of house that switches the lights on before the room is even full.",
     short: "The lights go on. Radar 019 starts here.",
     funFact: "Trace is the first touring DJ to come out of Uzbekistan — and in 2026 his track \"Good Time\" went to No. 1 on Beatport's House chart and No. 2 overall.",
+    artistName: 'Trace',
+    artistImage: 'https://i.scdn.co/image/ab6761610000e5eb58331d467b64a9cfad9d00b3',
+    coArtists: [
+      { name: 'Disla', image: 'https://i.scdn.co/image/ab6761610000e5eb8478b0a7147b2c27696114f8' },
+      { name: 'Danis', image: 'https://i.scdn.co/image/ab6761610000e5eb0260654b19ef08e66d487d1c' },
+    ],
     links: { spotify: 'https://open.spotify.com/track/6T43o0Jt5xqTz78j5XVhg7', youtube: '#', beatport: '#', soundcloud: '#' }
   },
 
