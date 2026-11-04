@@ -1,9 +1,9 @@
 name: Daily Pick of the Day Newsletter
 
 on:
-  schedule:
-    # 06:00 UTC = 08:00 CEST — GitHub Actions typically delays 1–3h, target delivery ~09:00 CEST
-    - cron: '0 6 * * *'
+  # Daily schedule switched off 2026-11-04 (no more Pick of the Day). Manual trigger still works.
+  # schedule:
+  #   - cron: '0 6 * * *'
   workflow_dispatch: # allow manual trigger from GitHub UI
 
 jobs:

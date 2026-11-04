@@ -4,6 +4,13 @@
 > Ersetzt v1.0 (Mai 2026) — die Website ist seither komplett neu gebaut (React-App statt statischer Einzelseiten).
 > v2.1 aktualisiert Abschnitt 3 (Design-System) nach dem "Quiet Signal"-Redesign — v2.0 beschrieb dort noch den Zwischenstand mit Video-Hintergrund/HomeB.jsx, der inzwischen wieder verworfen wurde.
 
+
+> **UPDATE 4. November 2026 — GRINLOUD radikal reduziert (gilt vor allem anderen in diesem Brief):**
+> - Startseite `/` = nur noch die **Stage** (`src/Stage.jsx`): aktueller Music-Radar-Mix als Vollbild-YouTube-Embed, Tracklist-Drawer, About/Impressum/Privacy. Kein Pick of the Day, kein Archiv, kein Subscribe, keine Spotify-Bar mehr auf der Startseite.
+> - `/pick/…`, `/radar/…`, `/archive/` bleiben online (Google, alte Links), sind aber nicht mehr verlinkt und werden nicht mehr gepflegt.
+> - Pro Radar (alle 14 Tage, Sonntag 10:00) nur noch: Cy kuratiert 14 Tracks, mixt, macht das Video. Claude trägt danach nur den RADAR-Block in `src/data.js` ein (number, subtitle, date, liveDate, nextDate, youtubeId, duration, tracks) und schiebt das alte Radar nach PREVIOUS_RADARS. **Keine PICKS-Einträge, keine Artist-Fotos, keine Spotify-Playlist, kein Out-Now-Clip, kein WhatsApp-Post mehr.**
+> - Case Study des alten Stands: isuntu.com/grinloud/ und Slides-Deck «GRINLOUD.com — Case Study».
+
 ---
 
 ## 1. WER IST GRINLOUD

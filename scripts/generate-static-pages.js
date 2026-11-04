@@ -320,42 +320,36 @@ ${head({ title, desc, url, ogType: 'music.playlist', image, jsonLd })}
 // pick, so "/" itself always has real, current content and metadata as of
 // the last build (same freshness window as the rest of this script's output
 // — see functions/_middleware.js for how same-day gaps are covered live).
-const homePick = publicPicks.find((p) => p.date <= TODAY); // today's pick, not the radar's last day
-if (homePick) {
-  const title = `${homePick.title} — ${homePick.artist} · GRINLOUD`;
-  const desc = homePick.info || homePick.short || `${homePick.title} by ${homePick.artist} — ${homePick.genre}, curated by GRINLOUD.`;
-  const spotify = homePick.links?.spotify && homePick.links.spotify !== '#' ? homePick.links.spotify : null;
-
+// Since Nov 2026 "/" is the Stage (current Music Radar mix, fullscreen —
+// see src/Stage.jsx), so the homepage is stamped with the live radar, not a pick.
+const homeRadar = publicRadars[0];
+if (homeRadar) {
+  const title = `GRINLOUD — Music Radar ${homeRadar.number}${homeRadar.subtitle ? ` · ${homeRadar.subtitle}` : ''}`;
+  const desc = `A hand-mixed Tech House & Bass House mix of ${(homeRadar.tracks || []).length} new releases, every other Sunday. Music Radar ${homeRadar.number}${homeRadar.subtitle ? ` — ${homeRadar.subtitle}` : ''}.`;
+  const yt = homeRadar.youtubeId ? `https://www.youtube.com/watch?v=${homeRadar.youtubeId}` : 'https://www.youtube.com/@grinloud';
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'MusicRecording',
-    name: homePick.title,
-    byArtist: { '@type': 'MusicGroup', name: homePick.artist },
-    genre: homePick.genre,
-    datePublished: homePick.date,
-    url: spotify || `${SITE}/`,
-    description: desc,
+    '@type': 'MusicPlaylist',
+    name: homeRadar.title,
+    url: `${SITE}/`,
+    numTracks: (homeRadar.tracks || []).length,
+    track: (homeRadar.tracks || []).map((t, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'MusicRecording', name: t.title, byArtist: { '@type': 'MusicGroup', name: t.artist }, genre: t.genre } })),
   };
-
+  const tracklistHtml = (homeRadar.tracks || []).map((t) => `
+      <li class="gl-fb-track"><span class="gl-fb-track__n">${t.n}</span><span><span class="gl-fb-track__title">${esc(t.title)}</span><br><span class="gl-fb-track__artist">${esc(t.artist)}</span></span><span class="gl-fb-track__meta">${t.bpm} BPM · ${esc(t.key)}</span></li>`).join('');
   const fallbackBody = `<div class="gl-fb">
-    <div class="gl-fb-eyebrow">GRINLOUD · PICK OF THE DAY · ${homePick.date}</div>
-    <h1>${esc(homePick.title)}</h1>
-    <div class="gl-fb-sub">${esc(homePick.artist)}</div>
-    <div class="gl-fb-meta">${esc(homePick.genre)} · ${homePick.bpm} BPM · ${esc(homePick.key)}${homePick.label ? ` · ${esc(homePick.label)}` : ''}</div>
-    <p class="gl-fb-info">${esc(desc)}</p>
-    ${homePick.funFact ? `<p class="gl-fb-fact"><strong>THE DETAILS</strong>${esc(homePick.funFact)}</p>` : ''}
-    <div class="gl-fb-cta-row">
-      ${spotify ? `<a class="gl-fb-cta gl-fb-cta--accent" href="${spotify}" target="_blank" rel="noreferrer">LISTEN ON SPOTIFY →</a>` : ''}
-      <a class="gl-fb-cta" href="/archive/">ARCHIVE →</a>
-    </div>
-    <p class="gl-fb-context">Today's ${seoGenre(homePick.genre)} Pick of the Day is part of GRINLOUD's daily ${seoGenre(homePick.genre)} picks. Every other Sunday, the GRINLOUD Music Radar mixes 14 new Tech House and Bass House tracks into one set. <a href="/about.html">More about GRINLOUD</a>.</p>
+    <div class="gl-fb-eyebrow">GRINLOUD · MUSIC RADAR · ${homeRadar.date}</div>
+    <h1>Music Radar ${homeRadar.number}</h1>
+    <div class="gl-fb-sub">${esc(homeRadar.subtitle || '')}</div>
+    <div class="gl-fb-cta-row"><a class="gl-fb-cta gl-fb-cta--accent" href="${yt}" target="_blank" rel="noreferrer">WATCH THE MIX ON YOUTUBE →</a></div>
+    <h2>TRACKLIST</h2>
+    <ul class="gl-fb-tracklist">${tracklistHtml}
+    </ul>
+    <p class="gl-fb-context">Every other Sunday, the GRINLOUD Music Radar mixes 14 new Tech House and Bass House tracks into one set. <a href="/about.html">More about GRINLOUD</a>.</p>
     <hr>
     <p style="font-size:11px; opacity:0.35;">${FOOTER_LINKS}</p>
   </div>`;
-
-  const homeCover = coverImages.get(homePick.id);
-
-  let patchedHome = builtShell
+  const patchedHome = builtShell
     .replace(/<title>.*?<\/title>/, `<title>${esc(title)}</title>`)
     .replace(/(<meta name="description" content=")[^"]*(")/, `$1${esc(desc)}$2`)
     .replace(/(<meta property="og:title"\s+content=")[^"]*(")/, `$1${esc(title)}$2`)
@@ -363,20 +357,9 @@ if (homePick) {
     .replace(/(<meta name="twitter:title"\s+content=")[^"]*(")/, `$1${esc(title)}$2`)
     .replace(/(<meta name="twitter:description" content=")[^"]*(")/, `$1${esc(desc)}$2`)
     .replace('<div id="root"></div>', `<div id="root">${fallbackBody}</div>`)
-    .replace('</head>', `<script id="ld-pick" type="application/ld+json">${JSON.stringify(jsonLd)}</script>\n<style>${FALLBACK_STYLE}</style>\n</head>`);
-
-  // Today's cover art beats the generic GRINLOUD graphic in link previews —
-  // only swap it in when the oEmbed fetch actually returned one.
-  if (homeCover) {
-    patchedHome = patchedHome
-      .replace(/(<meta property="og:image"\s+content=")[^"]*(")/, `$1${homeCover}$2`)
-      .replace(/(<meta property="og:image:width"\s+content=")[^"]*(")/, `$1640$2`)
-      .replace(/(<meta property="og:image:height"\s+content=")[^"]*(")/, `$1640$2`)
-      .replace(/(<meta name="twitter:image"\s+content=")[^"]*(")/, `$1${homeCover}$2`);
-  }
-
+    .replace('</head>', `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>\n<style>${FALLBACK_STYLE}</style>\n</head>`);
   writeFileSync(join(DIST, 'index.html'), patchedHome);
-  console.log(`[generate-static-pages] Homepage fallback stamped for "${homePick.title} — ${homePick.artist}" (${homePick.date}).`);
+  console.log(`[generate-static-pages] Homepage fallback stamped for Music Radar ${homeRadar.number}.`);
 }
 
 // ── Archive page ─────────────────────────────────────────────────────────

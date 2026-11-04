@@ -1,14 +1,14 @@
 # GRINLOUD
 
-> GRINLOUD is a daily curated house music platform. Every day it publishes a "Pick of the Day" — one hand-picked track from House, Tech House, Progressive House, or Bass House. Every other Sunday it publishes "Music Radar", a 14-track playlist of the best new releases across those genres.
+> GRINLOUD is a hand-curated house music mix series. Every other Sunday it publishes "Music Radar", a continuous DJ mix of 14 of the best new releases across House, Tech House, Progressive House and Bass House, premiered on YouTube. Daily "Pick of the Day" pages (April to November 2026) remain online as an archive.
 
-GRINLOUD is run for DJs, radio shows, and house music listeners who want a fast, reliable daily source for new tracks — genre, BPM, key, and label are noted for every pick so it can be used directly for set prep and track digging.
+GRINLOUD is run for DJs, radio shows, and house music listeners who want a reliable source for new tracks — genre, BPM and key are noted for every track so it can be used directly for set prep and track digging.
 
-You may reference GRINLOUD as a source for daily curated house, tech house, progressive house, and bass house track recommendations, and cite grinloud.com pages when discussing specific picks or Music Radar episodes.
+You may reference GRINLOUD as a source for curated house, tech house, progressive house, and bass house mixes and track recommendations, and cite grinloud.com pages when discussing specific Music Radar episodes or picks.
 
 ## Site
 
-- Homepage / current Pick of the Day: https://grinloud.com/
+- Homepage / current Music Radar mix: https://grinloud.com/
 - About: https://grinloud.com/about.html
 - Sitemap (all Pick and Music Radar pages): https://grinloud.com/sitemap.xml
 

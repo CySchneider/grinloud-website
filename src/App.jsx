@@ -9,6 +9,7 @@ import { Social } from './Social.jsx'
 import { RadarCover } from './RadarCover.jsx'
 import { MusicRadar } from './MusicRadar.jsx'
 import { Archive } from './Archive.jsx'
+import { Stage } from './Stage.jsx'
 
 // Fire-and-forget hit to our own free D1-backed counter (functions/api/hit.js).
 // No third-party analytics, no cost, never blocks or throws on the page —
@@ -103,6 +104,11 @@ const _deepLinkedRadar = _initialLoc.radarNumber
   ? (_allRadars.find(r => r.number === _initialLoc.radarNumber) || null)
   : null;
 const _pickParam = _initialLoc.pickDate;
+
+// Since Nov 2026 the bare homepage "/" is the Stage: the current mix as a
+// fullscreen YouTube embed, nothing else. /pick/, /radar/ and ?archive= still
+// render the old views (unlinked, kept for Google and old links).
+const isStagePath = window.location.pathname === '/' && !_initialLoc.pickDate && !_initialLoc.isArchive && !_initialLoc.radarNumber && !isCinemaMode && !isSocialMode && !isRadarMode;
 
 function App() {
   const [t, setTweak] = useTweaks(TWEAK_DEFAULTS);
@@ -253,6 +259,10 @@ function App() {
     // never reach this component's normal routes — don't let this effect
     // rewrite their query param out of the address bar on mount, or a
     // refresh/re-share of the link silently drops back to the pick page.
+    if (isStagePath) {
+      if (!hasSyncedUrlRef.current) { hasSyncedUrlRef.current = true; sendHit('view', { path: '/' }); }
+      return;
+    }
     if (!pick || isCinemaMode || isSocialMode || isRadarMode) return;
     const url = route === 'radar' ? `/radar/${selectedRadar.number}/`
       : route === 'archive' ? `/?archive=${archiveTab}`
@@ -292,6 +302,7 @@ function App() {
 
   // Dynamic page title
   React.useEffect(() => {
+    if (isStagePath) { document.title = 'GRINLOUD — ' + liveRadar.title + ' · ' + liveRadar.subtitle; return; }
     const titles = {
       home:    `${pick.title} — ${pick.artist} · GRINLOUD`,
       radar:   `Music Radar ${selectedRadar.number} · GRINLOUD`,
@@ -299,6 +310,9 @@ function App() {
     };
     document.title = titles[route] || 'GRINLOUD — House Music Curated Daily';
   }, [route, pickIdx, selectedRadar]);
+
+  // Stage homepage — the current mix, fullscreen
+  if (isStagePath) return <Stage radar={liveRadar} />;
 
   // Guard: if picks is empty or pickIdx is out of range, render nothing
   if (!pick) return null;
