@@ -54,6 +54,7 @@ Wie bisher, inkl. `summer house music`, `house music workout`, `festival house m
 
 ## Checkliste vor dem Veröffentlichen
 - [ ] Monat im Titel = Monat auf dem Thumbnail
+- [ ] Thumbnail und Album-Cover passen sichtbar zueinander (gleicher Stil, gleiche Farben, gleiches Grin-Outfit)
 - [ ] Titel ≤ 100 Zeichen, endet auf «GRINLOUD Radar 0XX»
 - [ ] Keine Platzhalter in eckigen Klammern in der Beschreibung (`[` suchen)
 - [ ] Tracklist ohne Zeitmarken, nummeriert 01.–10.
@@ -78,5 +79,51 @@ die ℗-Zeile auf Spotify; bei unklarem Rechteinhaber (z.B. «powered by co:bran
 ## Was gleich bleibt
 - Seit Radar 019: alle 14 Tage ein Radar mit 14 Tracks, Premiere jeden zweiten Sonntag um 10:00 morgens (Zürich) — geändert am 16.10.2026, vorher 18:00.
 - Kuration: nur Neuerscheinungen, nichts zu Altes und nichts, was schon überall rauf und runter lief. Beatport Top 10 / Top 100 sind ausdrücklich erlaubt (geklärt 6.10.2026).
-- Thumbnail-Design bleibt (schwarz, Grin-Figur, Wiedererkennung der Serie).
 - Die täglichen Pick-of-the-Day-Videos sind eingestellt.
+
+## Thumbnail + Album-Cover: Pop-Art-House-Stil (seit Radar 021, 14. November 2026)
+Ersetzt das schwarze Thumbnail-Format vom 7.8.2026. Grund: Schwarz geht im YouTube-Feed unter, knallige Farben fallen auf.
+Die alten Thumbnails 001–020 bleiben, wie sie sind.
+
+**Regel (Cy, 14.11.2026): Album-Cover und Thumbnail müssen pro Radar immer zueinander passen** —
+gleicher Stil, gleiche Farbpalette, gleiches Grin-Outfit wie im Video.
+
+**Stil (fix):** Pop-Art im Stil von House-/Rave-Postern — flache gesättigte Farben (Hot Pink, Electric Blue,
+Acid Yellow, Gold, Schwarz), dicke schwarze Outlines, Halftone-Punkte, leicht verrutschter Siebdruck,
+Risograph-Korn, Zickzack-Linien, Starbursts, Konfetti. Flache 2D-Posterkunst, nicht fotorealistisch, nicht 3D.
+Grins Gesicht immer per Referenzbild fix.
+
+**Thumbnail (16:9, fixes Layout):**
+- Grin rechts in voller Figur, tanzend — NIE angeschnitten (Kopf bis Sneakers sichtbar)
+- Links: oben klein «GRINLOUD RADAR 0XX», Mitte gross «NEW TECH &» / «BASS HOUSE», unten klein «[MONAT JAHR]»
+- Pro Video ändern sich nur Nummer, Monat und Grins Outfit (= Outfit aus dem Radar-Video)
+
+**Album-Cover (1:1):** freier pro Radar, gleicher Stil. Text (von Grok gesetzt): oben gross «GRINLOUD»,
+unten «MUSIC RADAR 0XX» und der Subtitle. Grin-Kopf als zentrales Motiv, Motiv passend zum Subtitle.
+GRINLOUD immer in Grossbuchstaben und richtig geschrieben prüfen.
+
+### Prompt-Vorlage Thumbnail (Radar 021 als Beispiel)
+```
+Use the exact same character head/face as shown in the attached reference images — do not alter or reinterpret the face in any way, keep it identical.
+16:9 YouTube thumbnail, bold pop-art illustration in a house-music rave poster style, flat saturated colors, thick black outlines, halftone dot shading, slight screen-print misregistration, grainy risograph texture.
+Background: explosive pop-art burst in hot pink, electric blue and acid yellow with bold zigzag lines and a few gold and black confetti pieces — keep it clean enough that the text stays readable.
+Right side: the character in full body, dancing energetically, completely visible from head to sneakers, never cropped at any edge — oversized shiny gold hoodie and baggy gold cargo pants with small black confetti print, chunky white sneakers, thick chunky silver chain. Realistic adult male proportions, drawn in the same pop-art style.
+Left side, text in bold blocky poster lettering with thick black outlines, spelled exactly:
+Top (small): "GRINLOUD RADAR 021"
+Middle (very large, two lines): "NEW TECH &" / "BASS HOUSE"
+Bottom (small): "NOVEMBER 2026"
+Flat 2D poster art, NOT photorealistic, NOT 3D.
+```
+
+### Prompt-Vorlage Album-Cover (Radar 021 «Twenty-One. Now Legal.» als Beispiel)
+```
+Use the exact same character head/face as shown in the attached reference images — do not alter or reinterpret the face in any way, keep it identical.
+Square 1:1 bold pop-art illustration in a house-music rave poster style, flat saturated colors, thick black outlines, halftone dot shading, slight screen-print misregistration, grainy risograph texture.
+Composition: the yellow smiley head of the character, large and centered, wearing a tiny tilted gold party hat, surrounded by graphic elements — a spinning black vinyl record, two vintage wood-cabinet loudspeakers with sound waves drawn as bold zigzag lines, gold and black confetti, starbursts, and a huge bold "21" in hot pink with a thick black outline behind the head.
+Text, all in bold blocky poster lettering with thick black outlines, spelled exactly:
+Top of the image (large): "GRINLOUD"
+Bottom, line 1 (smaller): "MUSIC RADAR 021"
+Bottom, line 2 (large): "TWENTY-ONE. NOW LEGAL."
+Color palette: hot pink, electric blue, acid yellow, gold and black.
+Energetic, loud, playful, graphic, flat 2D poster art, NOT photorealistic, NOT 3D.
+```

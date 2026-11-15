@@ -3648,34 +3648,34 @@ const PICKS = [
 ];
 
 
-// ── CURRENT RADAR — 020 ────────────────────────────────────────────────────────────────────
+// ── CURRENT RADAR — 021 ────────────────────────────────────────────────────────────────────
 const RADAR = {
-  id: 'radar-020',
-  number: '020',
-  title: 'Music Radar 020',
-  subtitle: 'Twenty Deep. No Sleep.',
-  cover: 'Music Radar Cover 020.jpg', // im Projekt-Root (aus "Neue Assets", auf 1501×1501 skaliert)
-  date: '02 NOV 2026',
-  liveDate: '2026-11-02', // first pick of this radar; radar unlocks the Sunday before (radarLive.js)
-  nextDate: '16 NOV 2026',
-  youtubeId: 'E4NjIL_yXSs',
-  spotifyUrl: 'https://open.spotify.com/playlist/2ZbzBWQfUjguaUB4DVykAM',
-  duration: '45:37',
+  id: 'radar-021',
+  number: '021',
+  title: 'Music Radar 021',
+  subtitle: 'Twenty-One. Now Legal.',
+  cover: 'Music Radar Cover 021.jpg', // im Projekt-Root (Pop-Art-Cover, 1501×1501)
+  date: '16 NOV 2026',
+  liveDate: '2026-11-16', // radar unlocks the Sunday before (radarLive.js) = Premiere So 15.11. 10:00
+  nextDate: '30 NOV 2026',
+  youtubeId: 'CsykinN2Pps',
+  spotifyUrl: '#', // keine Spotify-Playlist mehr seit 04.11.2026
+  duration: '49:30',
   tracks: [
-    { n: '01', title: "Hot Girls Party For Free (Extended Mix)", artist: "Noizu", bpm: 130, key: 'F Minor', genre: 'Bass House', cue: 'TBA' },
-    { n: '02', title: "Don't Look Back (Extended Mix)", artist: "ODF", bpm: 130, key: 'F Minor', genre: 'House', cue: 'TBA' },
-    { n: '03', title: "Señorita Bonita (Extended Version)", artist: "Cyava", bpm: 129, key: 'Bb Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '04', title: "Out of My Head (Extended Mix)", artist: "ANOTR", bpm: 131, key: 'Eb Minor', genre: 'House', cue: 'TBA' },
-    { n: '05', title: "Ritmo (Extended Mix)", artist: "jairo delli", bpm: 129, key: 'Eb Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '06', title: "Work With Me (Original Mix)", artist: "Green Velvet, Detlef", bpm: 130, key: 'Ab Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '07', title: "Undeniable (Extended Mix)", artist: "Odd Mob, Goodboys", bpm: 130, key: 'Db Minor', genre: 'Bass House', cue: 'TBA' },
-    { n: '08', title: "My Best Friend (Extended Mix)", artist: "Brandy, Matt Sassari, GIACOBBI", bpm: 128, key: 'Db Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '09', title: "Woop Woop (Original Mix)", artist: "Space Motion", bpm: 128, key: 'A Major', genre: 'Bass House', cue: 'TBA' },
-    { n: '10', title: "Break It Baby (Extended Mix)", artist: "Edd", bpm: 131, key: 'B Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '11', title: "3 Dimensional (Extended Mix)", artist: "Cashen", bpm: 130, key: 'E Minor', genre: 'Bass House', cue: 'TBA' },
-    { n: '12', title: "In Europe (Extended Mix)", artist: "Jay de Lys", bpm: 129, key: 'E Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '13', title: "Want Ya I Need Ya (Extended Mix)", artist: "JWave", bpm: 132, key: 'A Minor', genre: 'House', cue: 'TBA' },
-    { n: '14', title: "Check It Out (Original Mix)", artist: "HILLS (US)", bpm: 132, key: 'F Major', genre: 'Tech House', cue: 'TBA' },
+    { n: '01', title: "Pretty Girl (Original Mix)", artist: "Luuk Van Dijk, Sierra Volt", bpm: 130, key: 'Gb Minor', genre: 'House', cue: 'TBA' },
+    { n: '02', title: "Zwag (Original Mix)", artist: "Valek, EIZA", bpm: 129, key: 'Db Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '03', title: "No Brakes (Extended Mix)", artist: "Viot", bpm: 128, key: 'Ab Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '04', title: "Restless (Original Mix)", artist: "Sohail, NIINE", bpm: 130, key: 'Eb Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '05', title: "No Feelings (Extended Mix)", artist: "JHAY RHOD, Draxx (ITA)", bpm: 130, key: 'Bb Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '06', title: "Attitude (Extended Mix)", artist: "Pandaja", bpm: 129, key: 'F Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '07', title: "Marimbas (Original Mix)", artist: "Chiqito", bpm: 132, key: 'C Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '08', title: "Time To Move (Extended Mix)", artist: "Obeid", bpm: 130, key: 'G Minor', genre: 'House', cue: 'TBA' },
+    { n: '09', title: "Ill Behavior (Extended Mix)", artist: "A.D.O.R., ESSE (US)", bpm: 130, key: 'D Minor', genre: 'Bass House', cue: 'TBA' },
+    { n: '10', title: "Freak Boy (Original Mix)", artist: "Kily Ruiz", bpm: 128, key: 'A Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '11', title: "Found You (Extended Mix)", artist: "Luke DuBose", bpm: 128, key: 'E Minor', genre: 'House', cue: 'TBA' },
+    { n: '12', title: "Musik (Original Mix)", artist: "Lorenzo De Blanck", bpm: 130, key: 'G Major', genre: 'Tech House', cue: 'TBA' },
+    { n: '13', title: "FOMF (Extended Mix)", artist: "Zim", bpm: 129, key: 'G Major', genre: 'Bass House', cue: 'TBA' },
+    { n: '14', title: "No Bad Vibes (Original Mix)", artist: "Leandro Da Silva", bpm: 130, key: 'D Major', genre: 'Bass House', cue: 'TBA' },
   ]
 };
 
@@ -3683,6 +3683,35 @@ const RADAR = {
 // ── PREVIOUS RADARS — newest first ───────────────────────────────────────────
 // tracks arrays use same shape as RADAR.tracks: {n, title, artist, bpm, key, genre, cue}
 const PREVIOUS_RADARS = [
+  {
+    id: 'radar-020',
+    number: '020',
+    title: 'Music Radar 020',
+    subtitle: 'Twenty Deep. No Sleep.',
+    cover: 'Music Radar Cover 020.jpg', // im Projekt-Root (aus "Neue Assets", auf 1501×1501 skaliert)
+    date: '02 NOV 2026',
+    liveDate: '2026-11-02', // first pick of this radar; radar unlocks the Sunday before (radarLive.js)
+    nextDate: '16 NOV 2026',
+    youtubeId: 'E4NjIL_yXSs',
+    spotifyUrl: 'https://open.spotify.com/playlist/2ZbzBWQfUjguaUB4DVykAM',
+    duration: '45:37',
+    tracks: [
+      { n: '01', title: "Hot Girls Party For Free (Extended Mix)", artist: "Noizu", bpm: 130, key: 'F Minor', genre: 'Bass House', cue: 'TBA' },
+      { n: '02', title: "Don't Look Back (Extended Mix)", artist: "ODF", bpm: 130, key: 'F Minor', genre: 'House', cue: 'TBA' },
+      { n: '03', title: "Señorita Bonita (Extended Version)", artist: "Cyava", bpm: 129, key: 'Bb Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '04', title: "Out of My Head (Extended Mix)", artist: "ANOTR", bpm: 131, key: 'Eb Minor', genre: 'House', cue: 'TBA' },
+      { n: '05', title: "Ritmo (Extended Mix)", artist: "jairo delli", bpm: 129, key: 'Eb Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '06', title: "Work With Me (Original Mix)", artist: "Green Velvet, Detlef", bpm: 130, key: 'Ab Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '07', title: "Undeniable (Extended Mix)", artist: "Odd Mob, Goodboys", bpm: 130, key: 'Db Minor', genre: 'Bass House', cue: 'TBA' },
+      { n: '08', title: "My Best Friend (Extended Mix)", artist: "Brandy, Matt Sassari, GIACOBBI", bpm: 128, key: 'Db Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '09', title: "Woop Woop (Original Mix)", artist: "Space Motion", bpm: 128, key: 'A Major', genre: 'Bass House', cue: 'TBA' },
+      { n: '10', title: "Break It Baby (Extended Mix)", artist: "Edd", bpm: 131, key: 'B Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '11', title: "3 Dimensional (Extended Mix)", artist: "Cashen", bpm: 130, key: 'E Minor', genre: 'Bass House', cue: 'TBA' },
+      { n: '12', title: "In Europe (Extended Mix)", artist: "Jay de Lys", bpm: 129, key: 'E Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '13', title: "Want Ya I Need Ya (Extended Mix)", artist: "JWave", bpm: 132, key: 'A Minor', genre: 'House', cue: 'TBA' },
+      { n: '14', title: "Check It Out (Original Mix)", artist: "HILLS (US)", bpm: 132, key: 'F Major', genre: 'Tech House', cue: 'TBA' },
+    ]
+  },
   {
     id: 'radar-019',
     number: '019',
