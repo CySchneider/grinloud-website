@@ -302,7 +302,7 @@ function App() {
 
   // Dynamic page title
   React.useEffect(() => {
-    if (isStagePath) { document.title = 'GRINLOUD — ' + liveRadar.title + ' · ' + liveRadar.subtitle; return; }
+    if (isStagePath) return; // Stage sets its own title (selected mix)
     const titles = {
       home:    `${pick.title} — ${pick.artist} · GRINLOUD`,
       radar:   `Music Radar ${selectedRadar.number} · GRINLOUD`,
@@ -312,7 +312,12 @@ function App() {
   }, [route, pickIdx, selectedRadar]);
 
   // Stage homepage — the current mix, fullscreen
-  if (isStagePath) return <Stage radar={liveRadar} />;
+  if (isStagePath) {
+    const stageRadars = liveRadar === currentRadar
+      ? [currentRadar, ...window.GRINLOUD_DATA.PREVIOUS_RADARS]
+      : window.GRINLOUD_DATA.PREVIOUS_RADARS;
+    return <Stage radar={liveRadar} radars={stageRadars.filter(r => r.youtubeId)} />;
+  }
 
   // Guard: if picks is empty or pickIdx is out of range, render nothing
   if (!pick) return null;

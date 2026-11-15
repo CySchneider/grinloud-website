@@ -1,13 +1,26 @@
 // Stage: the radical homepage (since Nov 2026). One thing only — the current
 // Music Radar mix as a fullscreen YouTube embed, plus a tracklist drawer and
-// the legal links. Everything else (picks, radar pages, archive) stays online
+// the legal links. A dropdown on the radar number switches the Stage to any
+// earlier mix in place; the choice lives in the URL hash (grinloud.com/#020),
+// so it's shareable without touching the old /radar/NNN/ pages. Everything else (picks, radar pages, archive) stays online
 // for Google and old links, but is no longer linked from here.
 // Safari: plain functions and string concatenation in this render path.
 import React from 'react'
 import { radarDropLabel } from './radarLive.js'
 
+function radarFromHash(radars) {
+  var m = (window.location.hash || '').match(/^#(\d{3})$/);
+  if (!m) return null;
+  for (var i = 0; i < radars.length; i++) if (radars[i].number === m[1]) return radars[i];
+  return null;
+}
+
 function Stage(props) {
-  var radar = props.radar;
+  var latest = props.radar;
+  var radars = props.radars && props.radars.length ? props.radars : [latest];
+  var _sel = React.useState(function () { return radarFromHash(radars) || latest; });
+  var radar = _sel[0];
+  var setRadar = _sel[1];
   var _open = React.useState(false);
   var open = _open[0];
   var setOpen = _open[1];
@@ -19,8 +32,27 @@ function Stage(props) {
     return function () { window.removeEventListener('keydown', onKey); };
   }, [open]);
 
+  React.useEffect(function () {
+    function onHash() { setRadar(radarFromHash(radars) || latest); }
+    window.addEventListener('hashchange', onHash);
+    return function () { window.removeEventListener('hashchange', onHash); };
+  }, []);
+
+  React.useEffect(function () {
+    document.title = 'GRINLOUD — ' + radar.title + ' · ' + radar.subtitle;
+  }, [radar]);
+
+  function pick(e) {
+    var r = null;
+    for (var i = 0; i < radars.length; i++) if (radars[i].number === e.target.value) r = radars[i];
+    if (!r) return;
+    setRadar(r);
+    var url = r === latest ? window.location.pathname : '#' + r.number;
+    window.history.replaceState(null, '', url);
+  }
+
   var src = 'https://www.youtube.com/embed/' + radar.youtubeId + '?rel=0&modestbranding=1&playsinline=1';
-  var next = radar.nextDate ? radarDropLabel(radar.nextDate) : null;
+  var next = latest.nextDate ? radarDropLabel(latest.nextDate) : null;
 
   return (
     <div className="stage">
@@ -38,6 +70,7 @@ function Stage(props) {
       <main className="stage__screen">
         <div className="stage__video">
           <iframe
+            key={radar.youtubeId}
             src={src}
             title={radar.title + ' — ' + radar.subtitle}
             frameBorder="0"
@@ -50,7 +83,15 @@ function Stage(props) {
 
       <footer className="stage__bottom">
         <div className="stage__info">
-          <span className="stage__num">MUSIC RADAR {radar.number}</span>
+          <label className="stage__pick">
+            <span className="stage__num">MUSIC RADAR {radar.number}</span>
+            <span className="stage__caret" aria-hidden="true">▾</span>
+            <select value={radar.number} onChange={pick} aria-label="Choose a Music Radar mix">
+              {radars.map(function (r) {
+                return <option key={r.number} value={r.number}>{'Music Radar ' + r.number + ' — ' + r.subtitle + (r === latest ? ' (new)' : '')}</option>;
+              })}
+            </select>
+          </label>
           <span className="stage__slogan">{radar.subtitle}</span>
         </div>
         <div className="stage__actions">

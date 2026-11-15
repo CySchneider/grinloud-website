@@ -2198,6 +2198,10 @@ a { color: inherit; text-decoration: none; }
 @supports not (height: 100dvh) { .stage__video { width: min(100%, calc((100vh - 132px) * 16 / 9)); } }
 .stage__video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .stage__info { display: flex; align-items: baseline; gap: 14px; min-width: 0; }
+.stage__pick { position: relative; display: inline-flex; align-items: baseline; gap: 6px; cursor: pointer; border-bottom: 1px dashed rgba(255,230,0,0.5); padding-bottom: 2px; }
+.stage__pick:hover, .stage__pick:focus-within { border-bottom-color: #FFE600; }
+.stage__caret { font-size: 11px; color: #FFE600; }
+.stage__pick select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 16px; }
 .stage__num { font-size: 12px; font-weight: 700; letter-spacing: 0.18em; color: #FFE600; white-space: nowrap; }
 .stage__slogan { font-family: var(--qs-display); font-weight: 700; font-size: clamp(15px, 1.6vw, 20px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .stage__actions { display: flex; align-items: center; gap: 18px; }
