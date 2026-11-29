@@ -3648,34 +3648,34 @@ const PICKS = [
 ];
 
 
-// ── CURRENT RADAR — 021 ────────────────────────────────────────────────────────────────────
+// ── CURRENT RADAR — 022 ────────────────────────────────────────────────────────────────────
 const RADAR = {
-  id: 'radar-021',
-  number: '021',
-  title: 'Music Radar 021',
-  subtitle: 'Twenty-One. Now Legal.',
-  cover: 'Music Radar Cover 021.jpg', // im Projekt-Root (Pop-Art-Cover, 1501×1501)
-  date: '16 NOV 2026',
-  liveDate: '2026-11-16', // radar unlocks the Sunday before (radarLive.js) = Premiere So 15.11. 10:00
-  nextDate: '30 NOV 2026',
-  youtubeId: 'CsykinN2Pps',
+  id: 'radar-022',
+  number: '022',
+  title: 'Music Radar 022',
+  subtitle: 'Twenty-Two. Too Loud.',
+  cover: 'Music Radar Cover 022.jpg', // im Projekt-Root (Pop-Art-Cover)
+  date: '30 NOV 2026',
+  liveDate: '2026-11-30', // radar unlocks the Sunday before (radarLive.js) = Premiere So 29.11. 10:00
+  nextDate: '14 DEC 2026',
+  youtubeId: 'C0iSjVnuhnc',
   spotifyUrl: '#', // keine Spotify-Playlist mehr seit 04.11.2026
-  duration: '49:30',
+  duration: '48:41',
   tracks: [
-    { n: '01', title: "Pretty Girl (Original Mix)", artist: "Luuk Van Dijk, Sierra Volt", bpm: 130, key: 'Gb Minor', genre: 'House', cue: 'TBA' },
-    { n: '02', title: "Zwag (Original Mix)", artist: "Valek, EIZA", bpm: 129, key: 'Db Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '03', title: "No Brakes (Extended Mix)", artist: "Viot", bpm: 128, key: 'Ab Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '04', title: "Restless (Original Mix)", artist: "Sohail, NIINE", bpm: 130, key: 'Eb Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '05', title: "No Feelings (Extended Mix)", artist: "JHAY RHOD, Draxx (ITA)", bpm: 130, key: 'Bb Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '06', title: "Attitude (Extended Mix)", artist: "Pandaja", bpm: 129, key: 'F Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '07', title: "Marimbas (Original Mix)", artist: "Chiqito", bpm: 132, key: 'C Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '08', title: "Time To Move (Extended Mix)", artist: "Obeid", bpm: 130, key: 'G Minor', genre: 'House', cue: 'TBA' },
-    { n: '09', title: "Ill Behavior (Extended Mix)", artist: "A.D.O.R., ESSE (US)", bpm: 130, key: 'D Minor', genre: 'Bass House', cue: 'TBA' },
-    { n: '10', title: "Freak Boy (Original Mix)", artist: "Kily Ruiz", bpm: 128, key: 'A Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '11', title: "Found You (Extended Mix)", artist: "Luke DuBose", bpm: 128, key: 'E Minor', genre: 'House', cue: 'TBA' },
-    { n: '12', title: "Musik (Original Mix)", artist: "Lorenzo De Blanck", bpm: 130, key: 'G Major', genre: 'Tech House', cue: 'TBA' },
-    { n: '13', title: "FOMF (Extended Mix)", artist: "Zim", bpm: 129, key: 'G Major', genre: 'Bass House', cue: 'TBA' },
-    { n: '14', title: "No Bad Vibes (Original Mix)", artist: "Leandro Da Silva", bpm: 130, key: 'D Major', genre: 'Bass House', cue: 'TBA' },
+    { n: '01', title: "Right Where (Original Mix)", artist: "Joey London Style, James Poole", bpm: 129, key: 'Db Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '02', title: "Feel The Power (Extended Mix)", artist: "IDEMI", bpm: 132, key: 'Db Minor', genre: 'House', cue: 'TBA' },
+    { n: '03', title: "Heartbreaker (Extended Mix)", artist: "GISSA", bpm: 130, key: 'Ab Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '04', title: "Everybody Disco (Extended Mix)", artist: "Redhead Queen", bpm: 130, key: 'Eb Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '05', title: "Firecracker (Extended Mix)", artist: "Mellizos", bpm: 130, key: 'Bb Minor', genre: 'House', cue: 'TBA' },
+    { n: '06', title: "All I Want to Do (Extended Mix)", artist: "Earth n Days", bpm: 128, key: 'Bb Minor', genre: 'House', cue: 'TBA' },
+    { n: '07', title: "Jupiter Jam (Extended Mix)", artist: "Kyle Walker, Nate Katz", bpm: 129, key: 'F Minor', genre: 'House', cue: 'TBA' },
+    { n: '08', title: "Capo Blu (Extended Mix)", artist: "Tommy Santa", bpm: 128, key: 'Ab Major', genre: 'Tech House', cue: 'TBA' },
+    { n: '09', title: "XTC (Extended Mix)", artist: "Ranger, CHRSTPHR", bpm: 130, key: 'Eb Major', genre: 'Bass House', cue: 'TBA' },
+    { n: '10', title: "To The Drum (Extended Mix)", artist: "Dario Nunez, Alex Now (ES)", bpm: 128, key: 'C Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '11', title: "Feel It Now (Original Mix)", artist: "Donny Graves", bpm: 131, key: 'G Minor', genre: 'Bass House', cue: 'TBA' },
+    { n: '12', title: "Body Movin' (Original Mix)", artist: "Gino Da Koda, Gustaff", bpm: 130, key: 'D Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '13', title: "Nobody (Extended Mix)", artist: "Pako Ramirez", bpm: 129, key: 'A Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '14', title: "All Good (Extended Mix)", artist: "Likke", bpm: 130, key: 'E Minor', genre: 'House', cue: 'TBA' },
   ]
 };
 
@@ -3683,6 +3683,35 @@ const RADAR = {
 // ── PREVIOUS RADARS — newest first ───────────────────────────────────────────
 // tracks arrays use same shape as RADAR.tracks: {n, title, artist, bpm, key, genre, cue}
 const PREVIOUS_RADARS = [
+  {
+    id: 'radar-021',
+    number: '021',
+    title: 'Music Radar 021',
+    subtitle: 'Twenty-One. Now Legal.',
+    cover: 'Music Radar Cover 021.jpg', // im Projekt-Root (Pop-Art-Cover, 1501×1501)
+    date: '16 NOV 2026',
+    liveDate: '2026-11-16', // first pick of this radar; radar unlocks the Sunday before (radarLive.js)
+    nextDate: '30 NOV 2026',
+    youtubeId: 'CsykinN2Pps',
+    spotifyUrl: '#', // keine Spotify-Playlist mehr seit 04.11.2026
+    duration: '49:30',
+    tracks: [
+      { n: '01', title: "Pretty Girl (Original Mix)", artist: "Luuk Van Dijk, Sierra Volt", bpm: 130, key: 'Gb Minor', genre: 'House', cue: 'TBA' },
+      { n: '02', title: "Zwag (Original Mix)", artist: "Valek, EIZA", bpm: 129, key: 'Db Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '03', title: "No Brakes (Extended Mix)", artist: "Viot", bpm: 128, key: 'Ab Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '04', title: "Restless (Original Mix)", artist: "Sohail, NIINE", bpm: 130, key: 'Eb Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '05', title: "No Feelings (Extended Mix)", artist: "JHAY RHOD, Draxx (ITA)", bpm: 130, key: 'Bb Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '06', title: "Attitude (Extended Mix)", artist: "Pandaja", bpm: 129, key: 'F Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '07', title: "Marimbas (Original Mix)", artist: "Chiqito", bpm: 132, key: 'C Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '08', title: "Time To Move (Extended Mix)", artist: "Obeid", bpm: 130, key: 'G Minor', genre: 'House', cue: 'TBA' },
+      { n: '09', title: "Ill Behavior (Extended Mix)", artist: "A.D.O.R., ESSE (US)", bpm: 130, key: 'D Minor', genre: 'Bass House', cue: 'TBA' },
+      { n: '10', title: "Freak Boy (Original Mix)", artist: "Kily Ruiz", bpm: 128, key: 'A Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '11', title: "Found You (Extended Mix)", artist: "Luke DuBose", bpm: 128, key: 'E Minor', genre: 'House', cue: 'TBA' },
+      { n: '12', title: "Musik (Original Mix)", artist: "Lorenzo De Blanck", bpm: 130, key: 'G Major', genre: 'Tech House', cue: 'TBA' },
+      { n: '13', title: "FOMF (Extended Mix)", artist: "Zim", bpm: 129, key: 'G Major', genre: 'Bass House', cue: 'TBA' },
+      { n: '14', title: "No Bad Vibes (Original Mix)", artist: "Leandro Da Silva", bpm: 130, key: 'D Major', genre: 'Bass House', cue: 'TBA' },
+    ]
+  },
   {
     id: 'radar-020',
     number: '020',
