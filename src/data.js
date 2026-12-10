@@ -3648,34 +3648,34 @@ const PICKS = [
 ];
 
 
-// ── CURRENT RADAR — 022 ────────────────────────────────────────────────────────────────────
+// ── CURRENT RADAR — 023 ────────────────────────────────────────────────────────────────────
 const RADAR = {
-  id: 'radar-022',
-  number: '022',
-  title: 'Music Radar 022',
-  subtitle: 'Twenty-Two. Too Loud.',
-  cover: 'Music Radar Cover 022.jpg', // im Projekt-Root (Pop-Art-Cover)
-  date: '30 NOV 2026',
-  liveDate: '2026-11-30', // radar unlocks the Sunday before (radarLive.js) = Premiere So 29.11. 10:00
-  nextDate: '14 DEC 2026',
-  youtubeId: 'C0iSjVnuhnc',
+  id: 'radar-023',
+  number: '023',
+  title: 'Music Radar 023',
+  subtitle: 'Twenty-Three. Under the Tree.',
+  cover: 'Music Radar Cover 023.jpg', // im Projekt-Root (Pop-Art-Cover, 1408×1408)
+  date: '14 DEC 2026',
+  liveDate: '2026-12-14', // radar unlocks the Sunday before (radarLive.js) = Premiere So 13.12. 10:00
+  nextDate: '28 DEC 2026',
+  youtubeId: 'AEn1KA-huEw',
   spotifyUrl: '#', // keine Spotify-Playlist mehr seit 04.11.2026
-  duration: '48:41',
+  duration: '48:58',
   tracks: [
-    { n: '01', title: "Right Where (Original Mix)", artist: "Joey London Style, James Poole", bpm: 129, key: 'Db Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '02', title: "Feel The Power (Extended Mix)", artist: "IDEMI", bpm: 132, key: 'Db Minor', genre: 'House', cue: 'TBA' },
-    { n: '03', title: "Heartbreaker (Extended Mix)", artist: "GISSA", bpm: 130, key: 'Ab Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '04', title: "Everybody Disco (Extended Mix)", artist: "Redhead Queen", bpm: 130, key: 'Eb Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '05', title: "Firecracker (Extended Mix)", artist: "Mellizos", bpm: 130, key: 'Bb Minor', genre: 'House', cue: 'TBA' },
-    { n: '06', title: "All I Want to Do (Extended Mix)", artist: "Earth n Days", bpm: 128, key: 'Bb Minor', genre: 'House', cue: 'TBA' },
-    { n: '07', title: "Jupiter Jam (Extended Mix)", artist: "Kyle Walker, Nate Katz", bpm: 129, key: 'F Minor', genre: 'House', cue: 'TBA' },
-    { n: '08', title: "Capo Blu (Extended Mix)", artist: "Tommy Santa", bpm: 128, key: 'Ab Major', genre: 'Tech House', cue: 'TBA' },
-    { n: '09', title: "XTC (Extended Mix)", artist: "Ranger, CHRSTPHR", bpm: 130, key: 'Eb Major', genre: 'Bass House', cue: 'TBA' },
-    { n: '10', title: "To The Drum (Extended Mix)", artist: "Dario Nunez, Alex Now (ES)", bpm: 128, key: 'C Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '11', title: "Feel It Now (Original Mix)", artist: "Donny Graves", bpm: 131, key: 'G Minor', genre: 'Bass House', cue: 'TBA' },
-    { n: '12', title: "Body Movin' (Original Mix)", artist: "Gino Da Koda, Gustaff", bpm: 130, key: 'D Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '13', title: "Nobody (Extended Mix)", artist: "Pako Ramirez", bpm: 129, key: 'A Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '14', title: "All Good (Extended Mix)", artist: "Likke", bpm: 130, key: 'E Minor', genre: 'House', cue: 'TBA' },
+    { n: '01', title: "Chic (Original Mix)", artist: "Gianni Firmaio", bpm: 130, key: 'C Minor', genre: 'House', cue: 'TBA' },
+    { n: '02', title: "Body Right (Original Mix)", artist: "Mattia Scolaro", bpm: 130, key: 'Eb Major', genre: 'Tech House', cue: 'TBA' },
+    { n: '03', title: "Let It Ride (Extended Mix)", artist: "Luxo", bpm: 130, key: 'Eb Major', genre: 'Bass House', cue: 'TBA' },
+    { n: '04', title: "I Don't Care (Extended Mix)", artist: "Wuki", bpm: 130, key: 'Eb Major', genre: 'Bass House', cue: 'TBA' },
+    { n: '05', title: "4 THA STREETS (Extended Mix)", artist: "Tristan Henry, CHASEWEST", bpm: 132, key: 'C Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '06', title: "All The Lovers (Original Mix)", artist: "Luke Alessi", bpm: 130, key: 'G Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '07', title: "On My Mind (Extended Mix)", artist: "Stefan Meser", bpm: 130, key: 'D Minor', genre: 'House', cue: 'TBA' },
+    { n: '08', title: "I Wanna Teach You (Extended Mix)", artist: "RAJE, GOME, 2UP!", bpm: 132, key: 'F Major', genre: 'Tech House', cue: 'TBA' },
+    { n: '09', title: "House Control (Original Mix)", artist: "Mr.Martin", bpm: 128, key: 'D Minor', genre: 'House', cue: 'TBA' },
+    { n: '10', title: "A Special Groove (Let's Groove) (Original Mix)", artist: "George Morel, Job De Jong", bpm: 130, key: 'A Minor', genre: 'House', cue: 'TBA' },
+    { n: '11', title: "Secret (Extended Mix)", artist: "RAYZIR", bpm: 130, key: 'E Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '12', title: "Body Move (Extended Mix)", artist: "Tanya Louise, Alex Satry", bpm: 128, key: 'E Minor', genre: 'House', cue: 'TBA' },
+    { n: '13', title: "WORLDWIDE (Extended Mix)", artist: "PAWSA", bpm: 131, key: 'B Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '14', title: "Bass It Down (Original Mix)", artist: "Enrico Chirchiello, Simon Ricci", bpm: 130, key: 'Gb Minor', genre: 'Tech House', cue: 'TBA' },
   ]
 };
 
@@ -3683,6 +3683,35 @@ const RADAR = {
 // ── PREVIOUS RADARS — newest first ───────────────────────────────────────────
 // tracks arrays use same shape as RADAR.tracks: {n, title, artist, bpm, key, genre, cue}
 const PREVIOUS_RADARS = [
+  {
+    id: 'radar-022',
+    number: '022',
+    title: 'Music Radar 022',
+    subtitle: 'Twenty-Two. Too Loud.',
+    cover: 'Music Radar Cover 022.jpg', // im Projekt-Root (Pop-Art-Cover)
+    date: '30 NOV 2026',
+    liveDate: '2026-11-30', // first pick of this radar; radar unlocks the Sunday before (radarLive.js)
+    nextDate: '14 DEC 2026',
+    youtubeId: 'C0iSjVnuhnc',
+    spotifyUrl: '#', // keine Spotify-Playlist mehr seit 04.11.2026
+    duration: '48:41',
+    tracks: [
+      { n: '01', title: "Right Where (Original Mix)", artist: "Joey London Style, James Poole", bpm: 129, key: 'Db Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '02', title: "Feel The Power (Extended Mix)", artist: "IDEMI", bpm: 132, key: 'Db Minor', genre: 'House', cue: 'TBA' },
+      { n: '03', title: "Heartbreaker (Extended Mix)", artist: "GISSA", bpm: 130, key: 'Ab Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '04', title: "Everybody Disco (Extended Mix)", artist: "Redhead Queen", bpm: 130, key: 'Eb Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '05', title: "Firecracker (Extended Mix)", artist: "Mellizos", bpm: 130, key: 'Bb Minor', genre: 'House', cue: 'TBA' },
+      { n: '06', title: "All I Want to Do (Extended Mix)", artist: "Earth n Days", bpm: 128, key: 'Bb Minor', genre: 'House', cue: 'TBA' },
+      { n: '07', title: "Jupiter Jam (Extended Mix)", artist: "Kyle Walker, Nate Katz", bpm: 129, key: 'F Minor', genre: 'House', cue: 'TBA' },
+      { n: '08', title: "Capo Blu (Extended Mix)", artist: "Tommy Santa", bpm: 128, key: 'Ab Major', genre: 'Tech House', cue: 'TBA' },
+      { n: '09', title: "XTC (Extended Mix)", artist: "Ranger, CHRSTPHR", bpm: 130, key: 'Eb Major', genre: 'Bass House', cue: 'TBA' },
+      { n: '10', title: "To The Drum (Extended Mix)", artist: "Dario Nunez, Alex Now (ES)", bpm: 128, key: 'C Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '11', title: "Feel It Now (Original Mix)", artist: "Donny Graves", bpm: 131, key: 'G Minor', genre: 'Bass House', cue: 'TBA' },
+      { n: '12', title: "Body Movin' (Original Mix)", artist: "Gino Da Koda, Gustaff", bpm: 130, key: 'D Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '13', title: "Nobody (Extended Mix)", artist: "Pako Ramirez", bpm: 129, key: 'A Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '14', title: "All Good (Extended Mix)", artist: "Likke", bpm: 130, key: 'E Minor', genre: 'House', cue: 'TBA' },
+    ]
+  },
   {
     id: 'radar-021',
     number: '021',
