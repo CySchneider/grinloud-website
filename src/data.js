@@ -3648,34 +3648,34 @@ const PICKS = [
 ];
 
 
-// ── CURRENT RADAR — 023 ────────────────────────────────────────────────────────────────────
+// ── CURRENT RADAR — 024 ────────────────────────────────────────────────────────────────────
 const RADAR = {
-  id: 'radar-023',
-  number: '023',
-  title: 'Music Radar 023',
-  subtitle: 'Twenty-Three. Under the Tree.',
-  cover: 'Music Radar Cover 023.jpg', // im Projekt-Root (Pop-Art-Cover, 1408×1408)
-  date: '14 DEC 2026',
-  liveDate: '2026-12-14', // radar unlocks the Sunday before (radarLive.js) = Premiere So 13.12. 10:00
-  nextDate: '28 DEC 2026',
-  youtubeId: 'AEn1KA-huEw',
+  id: 'radar-024',
+  number: '024',
+  title: 'Music Radar 024',
+  subtitle: 'Twenty-Four. Seven.',
+  cover: 'Music Radar Cover 024.jpg', // im Projekt-Root (1501×1501)
+  date: '28 DEC 2026',
+  liveDate: '2026-12-28', // radar unlocks the Sunday before (radarLive.js) = Premiere So 27.12. 10:00
+  nextDate: '11 JAN 2027',
+  youtubeId: 'XnTFmoHVLYM',
   spotifyUrl: '#', // keine Spotify-Playlist mehr seit 04.11.2026
-  duration: '48:58',
+  duration: '46:53',
   tracks: [
-    { n: '01', title: "Chic (Original Mix)", artist: "Gianni Firmaio", bpm: 130, key: 'C Minor', genre: 'House', cue: 'TBA' },
-    { n: '02', title: "Body Right (Original Mix)", artist: "Mattia Scolaro", bpm: 130, key: 'Eb Major', genre: 'Tech House', cue: 'TBA' },
-    { n: '03', title: "Let It Ride (Extended Mix)", artist: "Luxo", bpm: 130, key: 'Eb Major', genre: 'Bass House', cue: 'TBA' },
-    { n: '04', title: "I Don't Care (Extended Mix)", artist: "Wuki", bpm: 130, key: 'Eb Major', genre: 'Bass House', cue: 'TBA' },
-    { n: '05', title: "4 THA STREETS (Extended Mix)", artist: "Tristan Henry, CHASEWEST", bpm: 132, key: 'C Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '06', title: "All The Lovers (Original Mix)", artist: "Luke Alessi", bpm: 130, key: 'G Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '07', title: "On My Mind (Extended Mix)", artist: "Stefan Meser", bpm: 130, key: 'D Minor', genre: 'House', cue: 'TBA' },
-    { n: '08', title: "I Wanna Teach You (Extended Mix)", artist: "RAJE, GOME, 2UP!", bpm: 132, key: 'F Major', genre: 'Tech House', cue: 'TBA' },
-    { n: '09', title: "House Control (Original Mix)", artist: "Mr.Martin", bpm: 128, key: 'D Minor', genre: 'House', cue: 'TBA' },
-    { n: '10', title: "A Special Groove (Let's Groove) (Original Mix)", artist: "George Morel, Job De Jong", bpm: 130, key: 'A Minor', genre: 'House', cue: 'TBA' },
-    { n: '11', title: "Secret (Extended Mix)", artist: "RAYZIR", bpm: 130, key: 'E Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '12', title: "Body Move (Extended Mix)", artist: "Tanya Louise, Alex Satry", bpm: 128, key: 'E Minor', genre: 'House', cue: 'TBA' },
-    { n: '13', title: "WORLDWIDE (Extended Mix)", artist: "PAWSA", bpm: 131, key: 'B Minor', genre: 'Tech House', cue: 'TBA' },
-    { n: '14', title: "Bass It Down (Original Mix)", artist: "Enrico Chirchiello, Simon Ricci", bpm: 130, key: 'Gb Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '01', title: "Hey Mami (Extended Mix)", artist: "Caal", bpm: 129, key: 'Bb Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '02', title: "Funky (Original Mix)", artist: "jairo delli", bpm: 130, key: 'F Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '03', title: "Bass Diva (Extended Mix)", artist: "Dale Howard", bpm: 131, key: 'F Minor', genre: 'House', cue: 'TBA' },
+    { n: '04', title: "Bed Shake (Original Mix)", artist: "Öwnboss, Schillist", bpm: 130, key: 'Eb Major', genre: 'Bass House', cue: 'TBA' },
+    { n: '05', title: "Shapeshifter (Original Mix)", artist: "Jamie Jones", bpm: 129, key: 'G Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '06', title: "Lambrusco Please (Extended Mix)", artist: "Simon Kidzoo", bpm: 128, key: 'G Minor', genre: 'House', cue: 'TBA' },
+    { n: '07', title: "Baby No Party (Original Mix)", artist: "Chicks Luv Us, AMMIL", bpm: 130, key: 'D Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '08', title: "Too Much Power (Original Mix)", artist: "METODI, Sam WOLFE", bpm: 131, key: 'F Major', genre: 'Bass House', cue: 'TBA' },
+    { n: '09', title: "House Kids (Original Mix)", artist: "ANATTA", bpm: 130, key: 'D Minor', genre: 'House', cue: 'TBA' },
+    { n: '10', title: "No Signal (Original Mix)", artist: "Pat, Öwnboss", bpm: 130, key: 'A Minor', genre: 'Bass House', cue: 'TBA' },
+    { n: '11', title: "L-BRDG (Original Mix)", artist: "Davide T, Draxx (ITA)", bpm: 130, key: 'E Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '12', title: "BEAT THE STREET (Extended Mix)", artist: "Riordan, Caleb Laurenson", bpm: 132, key: 'E Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '13', title: "On Me (Original Mix)", artist: "Malone Morez, RISCAT, Hans Groover", bpm: 130, key: 'B Minor', genre: 'Tech House', cue: 'TBA' },
+    { n: '14', title: "Reckless (Original Mix)", artist: "FIRZA", bpm: 129, key: 'Gb Minor', genre: 'Tech House', cue: 'TBA' },
   ]
 };
 
@@ -3683,6 +3683,35 @@ const RADAR = {
 // ── PREVIOUS RADARS — newest first ───────────────────────────────────────────
 // tracks arrays use same shape as RADAR.tracks: {n, title, artist, bpm, key, genre, cue}
 const PREVIOUS_RADARS = [
+  {
+    id: 'radar-023',
+    number: '023',
+    title: 'Music Radar 023',
+    subtitle: 'Twenty-Three. Under the Tree.',
+    cover: 'Music Radar Cover 023.jpg', // im Projekt-Root (Pop-Art-Cover, 1408×1408)
+    date: '14 DEC 2026',
+    liveDate: '2026-12-14', // radar unlocks the Sunday before (radarLive.js)
+    nextDate: '28 DEC 2026',
+    youtubeId: 'AEn1KA-huEw',
+    spotifyUrl: '#', // keine Spotify-Playlist mehr seit 04.11.2026
+    duration: '48:58',
+    tracks: [
+      { n: '01', title: "Chic (Original Mix)", artist: "Gianni Firmaio", bpm: 130, key: 'C Minor', genre: 'House', cue: 'TBA' },
+      { n: '02', title: "Body Right (Original Mix)", artist: "Mattia Scolaro", bpm: 130, key: 'Eb Major', genre: 'Tech House', cue: 'TBA' },
+      { n: '03', title: "Let It Ride (Extended Mix)", artist: "Luxo", bpm: 130, key: 'Eb Major', genre: 'Bass House', cue: 'TBA' },
+      { n: '04', title: "I Don't Care (Extended Mix)", artist: "Wuki", bpm: 130, key: 'Eb Major', genre: 'Bass House', cue: 'TBA' },
+      { n: '05', title: "4 THA STREETS (Extended Mix)", artist: "Tristan Henry, CHASEWEST", bpm: 132, key: 'C Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '06', title: "All The Lovers (Original Mix)", artist: "Luke Alessi", bpm: 130, key: 'G Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '07', title: "On My Mind (Extended Mix)", artist: "Stefan Meser", bpm: 130, key: 'D Minor', genre: 'House', cue: 'TBA' },
+      { n: '08', title: "I Wanna Teach You (Extended Mix)", artist: "RAJE, GOME, 2UP!", bpm: 132, key: 'F Major', genre: 'Tech House', cue: 'TBA' },
+      { n: '09', title: "House Control (Original Mix)", artist: "Mr.Martin", bpm: 128, key: 'D Minor', genre: 'House', cue: 'TBA' },
+      { n: '10', title: "A Special Groove (Let's Groove) (Original Mix)", artist: "George Morel, Job De Jong", bpm: 130, key: 'A Minor', genre: 'House', cue: 'TBA' },
+      { n: '11', title: "Secret (Extended Mix)", artist: "RAYZIR", bpm: 130, key: 'E Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '12', title: "Body Move (Extended Mix)", artist: "Tanya Louise, Alex Satry", bpm: 128, key: 'E Minor', genre: 'House', cue: 'TBA' },
+      { n: '13', title: "WORLDWIDE (Extended Mix)", artist: "PAWSA", bpm: 131, key: 'B Minor', genre: 'Tech House', cue: 'TBA' },
+      { n: '14', title: "Bass It Down (Original Mix)", artist: "Enrico Chirchiello, Simon Ricci", bpm: 130, key: 'Gb Minor', genre: 'Tech House', cue: 'TBA' },
+    ]
+  },
   {
     id: 'radar-022',
     number: '022',
